@@ -1,0 +1,52 @@
+# This repo holds names, notes and tools only. Game data, and anything
+# derived from it that contains game code or strings, stays local.
+
+# Scratch folder for local working files
+/work/
+
+# Disc images
+*.[iI][sS][oO]
+*.[bB][iI][nN]
+*.[cC][uU][eE]
+*.[mM][dD][fF]
+*.[mM][dD][sS]
+*.[nN][rR][gG]
+*.[cC][hH][dD]
+*.[cC][sS][oO]
+
+# Game executables, overlays, IOP modules and asset packs
+SCUS_974.02*
+SYSTEM.CNF
+*.[eE][lL][fF]
+*.[rR][eE][lL]
+*.[iI][rR][xX]
+*.[dD][aA][tT]
+
+# Decompiled C (CsDumpAll, injecthints, trimdump, slice)
+*.c
+
+# Hints, review contexts and raw exports contain game strings or code.
+# Only the reviewed files under ghidra/ are published.
+*.txt
+*.tsv
+!/ghidra/**/*.txt
+!/ghidra/**/*.tsv
+*.missing
+
+# Ghidra projects and archives
+*.gpr
+*.rep/
+*.gzf
+*.gar
+*.lock
+*.lock~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
