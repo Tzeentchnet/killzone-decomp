@@ -1,0 +1,133 @@
+# structure	offset	field	evidence (as in data_SCUS.tsv); fields that the engine names itself are in fields_SCUS.tsv
+render context (0x70003a00)	10	viewport	hook
+render context (0x70003a00)	8c	mode: 0 = flat, coordinates of the screen; 1 = 3D	hook
+render context (0x70003a00)	90	projection matrix	hook
+render context (0x70003a00)	d0	view matrix	hook
+render context (0x70003a00)	110	object matrix	hook
+render context (0x70003a00)	150	object, view and projection combined	hook
+render context (0x70003a00)	1ac	LOD scale, float	hook
+render context (0x70003a00)	20c	state of the current layer: operation, texture at +0x18, byte at +0x28 = has a texture	hook
+render context (0x70003a00)	285	byte: the layers get no fog of their own	hook
+render context (0x70003a00)	2c0	scissor rectangle	hook
+render camera	20	axis to the right, then forward +0x30, up +0x40, position +0x50	hook
+render camera	68	near plane	hook
+render camera	6c	far plane	hook
+render camera	70	vertical field of view, degrees	hook
+render camera	74	aspect	hook
+game ([0x00559178])	30	video mode (1: other number of lines)	hook
+game ([0x00559178])	34	widescreen	hook
+game ([0x00559178])	50	seconds for each step, float	hook
+game ([0x00559178])	54	speed of the clock, float	hook
+game ([0x00559178])	58	clock in seconds, float	hook
+game ([0x00559178])	5c	number of the step	hook
+game ([0x00559178])	64	steps in this frame	hook
+game ([0x00559178])	74	GamePlayInfo; +0x218 and +0x220 of it: count and list of players, 0x1e0 bytes each	hook
+game ([0x00559178])	7c	EntityManager	hook
+game ([0x00559178])	9c	RenderZoneManager	hook
+game ([0x00559178])	140	SkyScene	hook
+game ([0x00559178])	164	FirstPerson	hook
+game ([0x00559178])	210	flags	code
+resource manager ([0x00559170])	20	number of open stream files	hook
+resource manager ([0x00559170])	28	their list; the text of a file name starts at +0x10	hook
+resource manager ([0x00559170])	30	hash table: resource to places on the disc, 0x1c bytes for each entry	hook
+resource manager ([0x00559170])	38	mask of the hash	hook
+resource manager ([0x00559170])	4c	number of waiting loads	code
+resource manager ([0x00559170])	54	list of waiting loads	code
+resource manager: entry of the hash table	0	bit 31: in use	hook
+resource manager: entry of the hash table	4	the resource	hook
+resource manager: entry of the hash table	8	hash	hook
+resource manager: entry of the hash table	c	places: size of one (8), count, capacity, list of {number of the file, offset in it}	hook
+object manager	10	number of slots	hook
+object manager	18	slots, 0x10 bytes each: hash of the class, count, capacity, list of objects	hook
+class record	0	{name, size}	code
+class record	4	an empty function	code
+class record	8	factory	code
+class record	c	name	code
+class record	10	base class	code
+class record	14	id, as in the files; not a CRC32 of the name	code
+class record	18	size of an object	code
+class record	20	number of fields	code
+class record	28	list of fields	code
+class record	30	script methods	code
+field record	0	group	code
+field record	4	name	code
+field record	8	flags	code
+field record	c	offset in the object + 1, 0 = none (the setter and getter do it)	code
+field record	10	type of the field (a vtable), then the default value, getter and setter	code
+type info (C++ casts)	0	name	code
+type info (C++ casts)	4	size	code
+type info (C++ casts)	8	is abstract	code
+type info (C++ casts)	10	number of base classes	code
+type info (C++ casts)	18	base classes: {offset, type info}	code
+CoreObject	4	flags; bit 31: see slots +0x38 and +0x3c	code
+WorldNode	8	parent	hook
+GeometryObject	a0	bounding box in the world	hook
+Entity	b0	bounding box in the world	hook
+AnimatedEntity	104	animation controller	hook
+HumanoidActor	110	distance to the camera, float; the face with expressions shows below 4.5	hook
+HumanoidActor	160	HumanoidActorResource; +0x34 head, +0x38 head with expressions	hook
+HumanoidActor	2a4	not 0: talks	hook
+HumanoidActor	44c	zoom of the weapon, float	hook
+HumanoidActor	484	its body after death, another object	hook
+HumanoidActor	4f4	byte: what it holds is drawn	hook
+WheeledVehicle	290	not 0: the wheels are not drawn	hook
+WheeledVehicle	320	mesh of the wheels	hook
+WheeledVehicle	324	number of wheels	hook
+WheeledVehicle	32c	list of wheels: attachment, angle, height	hook
+FirstPerson	c	animation controller	hook
+FirstPerson	18	flags; bit 1: nothing is drawn	hook
+FirstPerson	3c	render camera	hook
+FirstPerson	a0	matrix of the weapon	hook
+FirstPerson	31c	the actor that is seen through	hook
+animation controller	24	model	hook
+animation controller	28	number of models in the hand	hook
+animation controller	30	their list	hook
+animation controller	68	byte: in view; decides how often a new pose is worked out	hook
+animation controller	74	matrices of the bones	hook
+animation controller	78	number of bones	hook
+animation controller	7c	skeleton	hook
+skeleton	3c	data: byte +6 number of attachments, byte +7 number of bones, +0x20 bones of 0x20 bytes, +0x24 attachments	hook
+skeleton: bone	c	name	hook
+static mesh	12	16 bits: equal for meshes with the same materials; order for meshes that are not sorted by distance	hook
+static mesh	1c	largest distance at which it is drawn, float	hook
+static mesh	20	bounding box	hook
+static mesh	3c	frame in which it was last drawn	hook
+mesh resource (second base)	10	the vtable at +0x14 has +0x18 DrawEntries and +0x1c AddRenderEntry	code
+material	1c	number of layers	hook
+material	24	list of layers, 0x90 bytes each	hook
+material	28	-1: draw all layers	code
+material layer	8	texture	hook
+material layer	c	operation	hook
+material layer	10	culling	hook
+material layer	1c	lighting	hook
+material layer	40	alpha	hook
+material layer	44	kind of fade	hook
+material layer	50	distances of the fade	hook
+material layer	7c	no fog	hook
+texture	10	palette; its colours start at +0x10	hook
+texture	20	number of pieces	hook
+texture	28	list of pieces; one without an address is only in the memory of the GS	hook
+texture	80	width, 16 bits	hook
+texture	84	height, 16 bits	hook
+texture	88	pixel format, byte: number in tex_pixelFormats	hook
+texture	a0	width and height that the coordinates of flat shapes count with	hook
+render entry (0x80 bytes)	4	mesh resource + 0x10	hook
+render entry (0x80 bytes)	10	matrix	hook
+render entry (0x80 bytes)	50	bounding box in the world	hook
+render entry (0x80 bytes)	68	light: six colours	hook
+render entry (0x80 bytes)	70	object for slot +0x84 of the mesh	code
+render entry (0x80 bytes)	74	matrices of the bones	hook
+mesh instance (0x50 bytes)	0	matrix	hook
+mesh instance (0x50 bytes)	40	light	hook
+scene renderer	470	16 lists, one for each draw order: entries that are not sorted by distance	code
+scene renderer	530	entries of the view	code
+scene renderer	540	16 lists: front to back	code
+scene renderer	600	16 lists: back to front	code
+movie player	28	state of the MPEG decoder	hook
+movie player	190	bytes: started, playing	hook
+movie player	194	DMA list that uploads the picture	hook
+grass clump (0x10 bytes)	0	position: three 16 bit numbers, in steps of 0.02 from the corner of the tree node	hook
+grass clump (0x10 bytes)	6	size, byte / 64	hook
+grass clump (0x10 bytes)	7	angle, byte: 255 = full turn	hook
+grass clump (0x10 bytes)	8	up axis: three signed bytes / 127	hook
+grass clump (0x10 bytes)	c	colour: red, green, blue	hook

@@ -1,0 +1,1388 @@
+# class	field	group	type	offset	getter	setter
+AIAimProfile	BestMaximumDistance	General	FLOA	18	-	-
+AIAimProfile	BestMinimumDistance	General	FLOA	1c	-	-
+AIAimProfile	ImproveCount	General	INT	24	-	-
+AIAimProfile	LoseAimDistance	General	FLOA	2c	-	-
+AIAimProfile	LoseAimTime	General	FLOA	28	-	-
+AIAimProfile	MaximumAngle	General	FLOA	20	-	-
+AIAimProfile	MaximumDistance	General	FLOA	10	-	-
+AIAimProfile	MinimumDistance	General	FLOA	14	-	-
+AIAimProfile	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AIArea	Waypoints	Containment	array UNT2	2c	-	-
+AIArea	Center	General	UNT2	c	-	-
+AIArea	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AIAreaGraph	Areas	General	array ref AIArea	8	-	-
+AIAreaGraph	WaypointMap	General	array UNT1	14	-	-
+AIAtmosphereBox	VisibilityDistance	General	FLOA	-	00386388	00386348
+AIBehaviourResource	Goal	General	STR	10	-	-
+AIBehaviourResource	Plan	General	array STR	14	-	-
+AIContextResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AIContextResource	Attack	Movement	MATC	28	-	-
+AIContextResource	Path	Movement	MPAC	14	-	-
+AIContextResource	Posture	Movement	MPOC	1c	-	-
+AIContextResource	Reload	Movement	MREC	24	-	-
+AIContextResource	Scan	Movement	STR	18	-	-
+AIContextResource	SkillContext	Movement	SKCX	20	-	-
+AIContextResource	SpeedModifier	Movement	FLOA	2c	-	-
+AIDangerArea	ExpiryTime	General	FLOA	1c	-	-
+AIDangerArea	Position	General	FVC3	c	-	-
+AIDangerArea	Radius	General	FLOA	18	-	-
+AIFaction	ClaimGroup	General	INT	20	-	-
+AIFaction	Color	General	RGBA	10	-	-
+AIFaction	Enemies	General	array ptr AIFaction	14	-	-
+AIFaction	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AIFaction	ShortName	General	STR	c	-	-
+AIFormation	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AIFormation	Positions	General	array struct 18	14	-	-
+AIIndividualConfig	Combat	AlertLevels	FLOA	fc	-	-
+AIIndividualConfig	GettingHit	AlertLevels	FLOA	f4	-	-
+AIIndividualConfig	ThreatsConfirmed	AlertLevels	FLOA	100	-	-
+AIIndividualConfig	ThreatsSuspected	AlertLevels	FLOA	104	-	-
+AIIndividualConfig	UnderAttack	AlertLevels	FLOA	f8	-	-
+AIIndividualConfig	Duration	CloseCombat	FLOA	40	-	-
+AIIndividualConfig	LoseDistanceA	CloseCombat	FLOA	50	-	-
+AIIndividualConfig	LoseDistanceB	CloseCombat	FLOA	54	-	-
+AIIndividualConfig	MoveContext	CloseCombat	ref AIContextResource	3c	-	-
+AIIndividualConfig	PanicDistance	CloseCombat	FLOA	4c	-	-
+AIIndividualConfig	ScareDistance	CloseCombat	FLOA	48	-	-
+AIIndividualConfig	Timeout	CloseCombat	FLOA	44	-	-
+AIIndividualConfig	Ammunition	Collect	FLOA	1c	-	-
+AIIndividualConfig	Health	Collect	FLOA	18	-	-
+AIIndividualConfig	Combat	DefaultMoveContexts	ref AIContextResource	110	-	-
+AIIndividualConfig	GettingHit	DefaultMoveContexts	ref AIContextResource	108	-	-
+AIIndividualConfig	NoThreats	DefaultMoveContexts	ref AIContextResource	11c	-	-
+AIIndividualConfig	ThreatsConfirmed	DefaultMoveContexts	ref AIContextResource	114	-	-
+AIIndividualConfig	ThreatsSuspected	DefaultMoveContexts	ref AIContextResource	118	-	-
+AIIndividualConfig	UnderAttack	DefaultMoveContexts	ref AIContextResource	10c	-	-
+AIIndividualConfig	FightingDistance	Eliminate	FRNG	2c	-	-
+AIIndividualConfig	LostTime	Eliminate	FLOA	24	-	-
+AIIndividualConfig	MoveContext	Eliminate	ref AIContextResource	20	-	-
+AIIndividualConfig	NearDistance	Eliminate	FLOA	28	-	-
+AIIndividualConfig	PanicSidestepTime	Eliminate	FLOA	38	-	-
+AIIndividualConfig	SidestepTime	Eliminate	FLOA	34	-	-
+AIIndividualConfig	AvoidFriendlyLOA	Flee	BOOL	58	-	-
+AIIndividualConfig	MoveContext	Flee	ref AIContextResource	5c	-	-
+AIIndividualConfig	AvoidFriendlyLOA	General	BOOL	10	-	-
+AIIndividualConfig	CoverTime	General	FLOA	14	-	-
+AIIndividualConfig	CoverTime	Heal	FLOA	70	-	-
+AIIndividualConfig	MoveContext	Heal	ref AIContextResource	60	-	-
+AIIndividualConfig	StartHealth	Heal	FLOA	64	-	-
+AIIndividualConfig	StartReplenishable	Heal	FLOA	68	-	-
+AIIndividualConfig	StopReplenishable	Heal	FLOA	6c	-	-
+AIIndividualConfig	LongIdleTime	Idle	FLOA	b0	-	-
+AIIndividualConfig	LongIdleTimeRange	Idle	FLOA	b4	-	-
+AIIndividualConfig	ShortIdleTime	Idle	FLOA	b8	-	-
+AIIndividualConfig	ShortIdleTimeRange	Idle	FLOA	bc	-	-
+AIIndividualConfig	StowWeapon	Idle	BOOL	c0	-	-
+AIIndividualConfig	MoveContext	Pursue	ref AIContextResource	7c	-	-
+AIIndividualConfig	PursueTime	Pursue	FLOA	84	-	-
+AIIndividualConfig	WaitTime	Pursue	FLOA	80	-	-
+AIIndividualConfig	LowAmmo	Reload	FLOA	78	-	-
+AIIndividualConfig	MoveContext	Reload	ref AIContextResource	74	-	-
+AIIndividualConfig	TimeOut	Relocate	FLOA	88	-	-
+AIIndividualConfig	EngageDistance	RulesOfEngagement	FLOA	8c	-	-
+AIIndividualConfig	LongScanTime	Scan	FLOA	90	-	-
+AIIndividualConfig	LongScanTimeRange	Scan	FLOA	94	-	-
+AIIndividualConfig	LongSubScanTime	Scan	FLOA	98	-	-
+AIIndividualConfig	LongSubScanTimeRange	Scan	FLOA	9c	-	-
+AIIndividualConfig	ShortScanTime	Scan	FLOA	a0	-	-
+AIIndividualConfig	ShortScanTimeRange	Scan	FLOA	a4	-	-
+AIIndividualConfig	ShortSubScanTime	Scan	FLOA	a8	-	-
+AIIndividualConfig	ShortSubScanTimeRange	Scan	FLOA	ac	-	-
+AIIndividualConfig	SearchTime	Search	FLOA	c8	-	-
+AIIndividualConfig	WaitTime	Search	FLOA	c4	-	-
+AIIndividualConfig	MaximumTime	Suppress	FLOA	d0	-	-
+AIIndividualConfig	MinimumDistance	Suppress	FLOA	cc	-	-
+AIIndividualConfig	CoverTime	TakeCover	FLOA	e4	-	-
+AIIndividualConfig	CrouchDistance	TakeCover	FLOA	ec	-	-
+AIIndividualConfig	ExposedDelay	TakeCover	FLOA	d8	-	-
+AIIndividualConfig	GettingHitDelay	TakeCover	FLOA	e0	-	-
+AIIndividualConfig	MoveContext	TakeCover	ref AIContextResource	d4	-	-
+AIIndividualConfig	StandDistance	TakeCover	FLOA	e8	-	-
+AIIndividualConfig	UnderAttackDelay	TakeCover	FLOA	dc	-	-
+AIIndividualConfig	WaitTime	Wander	FLOA	f0	-	-
+AIIndividualResource	Behaviours	Behaviour	array ref AIBehaviourResource	14	-	-
+AIIndividualResource	ConfigurationCondition	Behaviour	struct 10	2c	-	-
+AIIndividualResource	Configurations	Behaviour	array ref AIIndividualConfig	20	-	-
+AIIndividualResource	HintMappings	Context	array struct c	44	-	-
+AIIndividualResource	IsWaypointBased	General	BOOL	10	-	-
+AIIndividualResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AIIndividualResource	Roles	General	STR	-	003567d8	00356680
+AIIndividualResource	Alert	Perception	ref AIPerception	68	-	-
+AIIndividualResource	AlertNight	Perception	ref AIPerception	6c	-	-
+AIIndividualResource	Idle	Perception	ref AIPerception	60	-	-
+AIIndividualResource	IdleNight	Perception	ref AIPerception	64	-	-
+AIIndividualResource	Skills	Skills	ref AISkillResource	40	-	-
+AIIndividualResource	AimProfile	Weapons	ref AIAimProfile	50	-	-
+AIIndividualResource	Preferences	Weapons	array ref AIWeaponPreference	54	-	-
+AIManagerKin	BehindDifference	HintFeedback	FLOA	1e84	-	-
+AIManagerKin	BehindThreat	HintFeedback	FLOA	1e80	-	-
+AIManagerKin	IdleTimeOut	HintFeedback	FLOA	1e88	-	-
+AIManagerKin	BigSpreeSize	PlayerFeedback	INT	1e7c	-	-
+AIManagerKin	BuddyRange	PlayerFeedback	FLOA	1e5c	-	-
+AIManagerKin	BurstGoodScore	PlayerFeedback	FLOA	1e68	-	-
+AIManagerKin	BurstGreatScore	PlayerFeedback	FLOA	1e64	-	-
+AIManagerKin	BurstOkayScore	PlayerFeedback	FLOA	1e6c	-	-
+AIManagerKin	BurstPoorScore	PlayerFeedback	FLOA	1e70	-	-
+AIManagerKin	BurstTimeOut	PlayerFeedback	FLOA	1e60	-	-
+AIManagerKin	SmallSpreeSize	PlayerFeedback	INT	1e78	-	-
+AIManagerKin	SpreeTimeOut	PlayerFeedback	FLOA	1e74	-	-
+AIMarker	Lean	AI	BOOL	-	004d53e0	004d53c0
+AIMarker	Radius	AI	FLOA	6c	-	-
+AIMarker	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AINearestWaypoint	MaxMatchDistanceSquared	General	FLOA	14	-	-
+AINearestWaypoint	MaxUpwardMatchDistance	General	FLOA	1c	-	-
+AINearestWaypoint	MinMatchDistanceSquared	General	FLOA	18	-	-
+AINearestWaypoint	ScaleFactorForXCoords	General	FLOA	20	-	-
+AIPerception	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AIPerception	Range	Hearing	FLOA	a0	-	-
+AIPerception	AtmosphereInfluence	Vision	FLOA	9c	-	-
+AIPerception	DirectAngle	Vision	FLOA	14	-	-
+AIPerception	DirectDistance	Vision	FLOA	10	-	-
+AIPerception	DirectHeightScale	Vision	FLOA	18	-	-
+AIPerception	DirectPerpendicularFactor	Vision	struct 18	34	-	-
+AIPerception	DirectSensitivity	Vision	struct 18	1c	-	-
+AIPerception	LightInfluence	Vision	FLOA	98	-	-
+AIPerception	PeripheralAngleFactor	Vision	struct 18	68	-	-
+AIPerception	PeripheralPerpendicularFactor	Vision	struct 18	80	-	-
+AIPerception	PeripheralRadius	Vision	FLOA	4c	-	-
+AIPerception	PeripheralSensitivity	Vision	struct 18	50	-	-
+AIPlayerBehaviorCategories	Categories	General	array struct 18	8	-	-
+AIPlayerBehaviorCategories	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AISignalType	Anger	General	FLOA	38	-	-
+AISignalType	Delay	General	FLOA	30	-	-
+AISignalType	Fear	General	FLOA	44	-	-
+AISignalType	GestureDirection	General	GSDI	28	-	-
+AISignalType	GestureId	General	INT	24	-	-
+AISignalType	Happy	General	FLOA	3c	-	-
+AISignalType	Lifetime	General	FLOA	14	-	-
+AISignalType	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AISignalType	Pain	General	FLOA	4c	-	-
+AISignalType	Priority	General	FLOA	10	-	-
+AISignalType	Sad	General	FLOA	40	-	-
+AISignalType	Shouted	General	BOOL	34	-	-
+AISignalType	ShowSubtitles	General	BOOL	1c	-	-
+AISignalType	Soundname	General	STR	20	-	-
+AISignalType	Subtitle	General	STR	18	-	-
+AISignalType	Surprised	General	FLOA	48	-	-
+AISignalType	VoiceId	General	INT	2c	-	-
+AISkillResource	BodyGoals	General	array STR	10	-	-
+AISkillResource	Skills	General	array STR	1c	-	-
+AISquadResource	Behaviours	Behaviour	array ref AIBehaviourResource	10	-	-
+AISquadResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AITalkState	LookTalkPartner	General	INT	5c	-	-
+AITalkState	NextStates	General	array ptr AITalkState	50	-	-
+AITalkStateProximity	TriggerRadius	General	FLOA	60	-	-
+AITalkStateUse	MenuText	General	STR	60	-	-
+AITalkStateUse	TriggerRadius	General	FLOA	64	-	-
+AITalkStateWaitForLine	TriggerState	General	ptr AITalkState	60	-	-
+AITerrainManager	AreaGraph	Areas	ref AIAreaGraph	20	-	-
+AITerrainManager	TacticalValuesFaction1	Tactical	ref AIWaypointTacticalValuesGeneral	98	-	-
+AITerrainManager	TacticalValuesFaction2	Tactical	ref AIWaypointTacticalValuesGeneral	9c	-	-
+AITerrainManager	BufferManager	Terrain	ref AIWaypointBufferManager	18	-	-
+AITerrainManager	Grid	Terrain	ref AIWaypointGrid	8	-	-
+AITerrainManager	NearestWaypoints	Terrain	ref AINearestWaypoint	10	-	-
+AITerrainManager	OutgoingNeighbors	Terrain	ref AIWaypointNeighbors	c	-	-
+AITerrainManager	Visibility	Terrain	ref AIWaypointVisibility	14	-	-
+AIWaypointBufferManager	NumberOfBuffers	General	INT	8	-	-
+AIWaypointTacticalValues	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+AIWeaponPreference	AimTime	General	FLOA	24	-	-
+AIWeaponPreference	BurstSizeDeviation	General	FLOA	30	-	-
+AIWeaponPreference	BurstSizeMedian	General	FLOA	2c	-	-
+AIWeaponPreference	Collect	General	FLOA	28	-	-
+AIWeaponPreference	Preference	General	struct 10	14	-	-
+AIWeaponPreference	WeaponId	General	STR	10	-	-
+ActionButtonTrigger	Choyan	TriggerOptions	BOOL	8a	-	-
+ActionButtonTrigger	FrontFacingCheck	TriggerOptions	BOOL	7d	-	-
+ActionButtonTrigger	Hakha	TriggerOptions	BOOL	8b	-	-
+ActionButtonTrigger	LineOfSightCheck	TriggerOptions	BOOL	7c	-	-
+ActionButtonTrigger	Luger	TriggerOptions	BOOL	89	-	-
+ActionButtonTrigger	Object	TriggerOptions	ref WorldNode	78	-	-
+ActionButtonTrigger	Templar	TriggerOptions	BOOL	88	-	-
+ActionButtonTrigger	TriggerDistance	TriggerOptions	FLOA	80	-	-
+ActionButtonTrigger	TriggeredByEnemy	TriggerOptions	BOOL	84	-	-
+ActionButtonTrigger	TriggeredByFriendly	TriggerOptions	BOOL	84	-	-
+ActionButtonTrigger	TriggeredByNeutral	TriggerOptions	BOOL	84	-	-
+ActionButtonTrigger	TriggeredByPlayer	TriggerOptions	BOOL	84	-	-
+Actor	DefensiveCapability	AI	FLOA	200	-	-
+Actor	OffensiveCapability	AI	FLOA	1fc	-	-
+Actor	AimHeadingRange	Aim	FRNG	-	00457340	00457310
+Actor	AimPitchRange	Aim	FRNG	-	004573a0	00457370
+Actor	MaxAimHeadingSpeed	Aim	FLOA	-	00457260	00457240
+Actor	MaxAimPitchSpeed	Aim	FLOA	-	004572a0	00457280
+Actor	MinAimSpeed	Aim	FLOA	-	004572e0	004572c0
+Actor	Dynamic	Health	FLOA	-	00457460	00457450
+Actor	Immortal	Health	BOOL	248	-	-
+Actor	RechargeDelay	Health	FLOA	234	-	-
+Actor	RechargeSpeed	Health	FLOA	238	-	-
+Actor	Static	Health	FLOA	-	00457440	00457410
+Actor	MaxTurnSpeed	Movement	FLOA	-	00457220	00457200
+Actor	ViewConeAngle	Vision	FLOA	-	004573f0	004573d0
+ActorStatistics	Points	GameMode	INT	3c	-	-
+ActorStatistics	BulletsFired	General	INT	28	-	-
+ActorStatistics	Deaths	General	INT	10	-	-
+ActorStatistics	Distance	General	FLOA	18	-	-
+ActorStatistics	EnemyHits	General	INT	30	-	-
+ActorStatistics	EnemyKills	General	INT	20	-	-
+ActorStatistics	FriendlyHits	General	INT	34	-	-
+ActorStatistics	HeadShots	General	INT	38	-	-
+ActorStatistics	Kills	General	INT	1c	-	-
+ActorStatistics	ProjectilesFired	General	INT	2c	-	-
+ActorStatistics	TeamKills	General	INT	24	-	-
+ActorStatistics	TimePlayed	General	FLOA	14	-	-
+AmbientSoundZone	FadeDistance	General	FLOA	144	-	-
+AmbientSoundZone	Priority	General	INT	148	-	-
+AmbientSoundZone	StreamIndex	Sound	INT	14c	-	-
+AmbientSoundZone	Volume	Sound	FLOA	140	-	-
+AmmoPickupResource	NumAmmo	Settings	INT	20	-	-
+AmmoPickupResource	WeaponType	Settings	EWPT	24	-	-
+AnimatedEntity	AnimationStateManager	Appearance	ref AnimationStateManager	178	-	-
+AnimatedEntity	SkinnedMeshResource	Appearance	ref SkinnedMeshResource	174	-	-
+AnimatedTexture	Speed	Animation	FLOA	68	-	-
+AnimatedTexture	TextureList	Animation	array struct c	58	-	-
+AnimationCollectionResource	Animations	General	array ref AnimationResource	10	-	-
+AnimationEventResource	Events	Actions	array struct 10	8	-	-
+AnimationEventResource	Sounds	Actions	array struct 14	14	-	-
+AnimationResource	Actions	Animation	ref AnimationEventResource	14	-	-
+AnimationResource	LoopMode	Animation	LPMD	10	-	-
+AnimationState	Switches	Actions	array struct 48	14	-	002fad98
+AnimationState	Resource	Animation	ref AnimationResource	10	-	-
+AnimationState	StateEvents	Animation	ref AnimationStateEvents	20	-	-
+AnimationState	Substates	Animation	array ref AnimationState	24	-	-
+AnimationStateEvents	AbortStateMessage	Animation	STR	28	-	-
+AnimationStateEvents	EnterStateMessage	Animation	STR	20	-	-
+AnimationStateEvents	LeaveStateMessage	Animation	STR	24	-	-
+AnimationStateManager	DefaultState	Animation	ref AnimationState	28	-	-
+AnimationStateManager	ExpressionNames	Animation	array STR	4c	-	-
+AnimationStateManager	SoundEvents	Animation	array struct 18	10	-	-
+AnimationStateManager	States	Animation	array ref AnimationState	2c	-	-
+AnimationStateManager	TextEvents	Animation	array struct 14	1c	-	-
+AnimationStateManager	VariableNames	Animation	array STR	58	-	-
+AnimationStateManager	AllAnims	General	ref AnimationCollectionResource	48	-	-
+AnimationStateManager	Do3DSound	Sounds	BOOL	38	-	-
+Area	Scale2X	General	BOOL	64	-	-
+AreaTrigger	TriggerArea	General	ref Area	78	-	-
+AreaTrigger	TriggeredByEnemy	General	BOOL	7c	-	-
+AreaTrigger	TriggeredByFriendly	General	BOOL	7c	-	-
+AreaTrigger	TriggeredByNeutral	General	BOOL	7c	-	-
+AreaTrigger	TriggeredByPlayer	General	BOOL	7c	-	-
+BlendShapeAnimationResource	Channels	General	array ref BlendShapeAnimator	1c	-	-
+BlendShapeAnimationResource	Duration	General	FLOA	18	-	-
+BlendShapeAnimator	ChannelNumber	General	INT	8	-	-
+BlendShapeAnimator	CompressedKeys	General	struct 18	c	-	-
+BoxLight	InnerBox	General	BBOX	c0	-	-
+BreakableObject	BrokenCollisionResource	Collision	ref CollisionResource	17c	-	002536e0
+BreakableObject	CollisionBounds	Collision	BBOX	160	-	-
+BreakableObject	NormalCollisionResource	Collision	ref CollisionResource	178	-	00253660
+BreakableObject	ParticleSystemOrientation	Effects	MPRJ	190	-	00253760
+BreakableObject	ParticleSystemResource	Effects	ref ParticleSystemResource	180	-	-
+BreakableObject	SoundResource	Effects	ref SoundResource	1d0	-	-
+BreakableObject	BrokenMeshResource	General	ref StaticMeshResource	114	-	-
+BreakableObject	BulletDamage	General	BOOL	1d4	-	-
+BreakableObject	Health	General	FLOA	1d8	-	-
+BreakableObject	KnifeDamage	General	BOOL	1d4	-	-
+BreakableObject	NormalMeshResource	General	ref StaticMeshResource	110	-	-
+BreakableObject	ObjectDamage	General	BOOL	1d4	-	-
+BreakableObject	ProjectileDamage	General	BOOL	1d4	-	-
+CamFirstPerson	Fly	Constraints	BOOL	90	-	-
+CamFirstPerson	MaxPitch	Constraints	FLOA	cc	-	-
+CamFirstPerson	MinPitch	Constraints	FLOA	c8	-	-
+CamFirstPerson	Forward	Speed	FLOA	a8	-	-
+CamFirstPerson	MouseLookX	Speed	FLOA	c0	-	-
+CamFirstPerson	MouseLookY	Speed	FLOA	c4	-	-
+CamFirstPerson	Strafe	Speed	FLOA	b0	-	-
+CamFirstPerson	UpDown	Speed	FLOA	b4	-	-
+CamOrbit	Distance	General	FLOA	a8	-	004f9ef0
+CamOrbit	Pan	General	FVC3	ac	-	004f9f18
+CamOrbit	Target	General	FVC3	90	-	-
+CamOrbit	MouseLookX	Speed	FLOA	a0	-	-
+CamOrbit	MouseLookY	Speed	FLOA	a4	-	-
+CamOrtho	Perspective	Frustum	BOOL	78	-	-
+Camera	FOVAspectAdjust	Frustum	BOOL	80	-	-
+Camera	FarPlane	Frustum	FLOA	6c	-	-
+Camera	FieldOfView	Frustum	FLOA	70	-	-
+Camera	NearPlane	Frustum	FLOA	68	-	-
+Camera	Perspective	Frustum	BOOL	78	-	-
+Camera	ViewConeAspect	Frustum	FLOA	74	-	-
+Camera	Zoom	Frustum	FLOA	7c	-	-
+Camera	UseJoystick	Input	BOOL	65	-	-
+Camera	UseKeyboard	Input	BOOL	66	-	-
+Camera	UseMouse	Input	BOOL	64	-	-
+CheckPoint	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+CollisionInstance	CollisionGroup	Collision	UINT	-	004a23d0	004a23c0
+CollisionInstance	CollisionResource	Collision	ref CollisionResource	-	00302978	003028f8
+CollisionInstance	Enabled	Collision	BOOL	-	003029c0	00302988
+CollisionMeshInstance	MeshResource	General	ref StaticMeshResource	138	-	003ddfd8
+CollisionMultiResource	Resources	General	array ref CollisionResource	30	-	-
+CollisionResource	CollisionGroup	General	UINT	-	004a3190	004a3180
+CollisionResource	LocalBounds	General	BBOX	18	-	-
+CollisionResourceBox	MaterialType	General	UNT2	30	-	-
+CollisionResourceSphere	MaterialType	General	UNT2	34	-	-
+CollisionResourceSphere	Radius	General	FLOA	30	-	003ebaf0
+CompositeSkeletonAnimationResource	AnimationInfo	Animation	array struct 1c	18	-	-
+CompositeSkeletonAnimationResource	Animations	Animation	array ref SkeletonBaseAnimationResource	28	-	003c0ea0
+CompositeSkeletonAnimationResource	BaseAnimationIndex	Animation	INT	24	-	-
+CoreObject	Name	General	STR	-	00177a00	001779d8
+CoreObject	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+CoreObject	Parent	General	ptr CoreObject	-	001779b0	00177968
+CoreScript	Script	General	STR	-	003a7e70	003a7e48
+Corona	AngleFactor	General	FLOA	c4	-	-
+Corona	Collision	General	BOOL	cc	-	-
+Corona	CollisionRays	General	INT	d4	-	-
+Corona	CollisionSize	General	FLOA	d8	-	-
+Corona	Color	General	RGBA	f8	-	-
+Corona	FadeDistance	General	FLOA	f0	-	-
+Corona	FadeInTime	General	FLOA	e8	-	-
+Corona	FadeOutTime	General	FLOA	ec	-	-
+Corona	Material	General	ref Material	100	-	-
+Corona	Rotate	General	BOOL	c0	-	-
+Corona	Size	General	FLOA	c8	-	004ff5c0
+Corona	SortMode	General	SRTM	-	004ff650	004ff630
+Corona	SortOrder	General	SRTO	-	004ff5f0	004ff5d0
+CountdownTimer	Duration	-	FLOA	14	-	-
+CrawlAreaInstance	Resource	General	ref CrawlAreaResource	130	-	-
+CutScene	AnimationLinks	General	array struct c	8	-	-
+CutScene	Duration	General	FLOA	24	-	-
+CutScene	OwnedObjects	General	array ref CoreObject	14	-	-
+CutScene	Script	General	ref KillZoneScript	20	-	-
+DecalInstance	Resource	General	ref DecalResource	c0	-	-
+DecalResource	ClipDecal	General	BOOL	38	-	-
+DecalResource	DecalThreshold	General	INT	18	-	-
+DecalResource	FadeInTime	General	FLOA	28	-	-
+DecalResource	FadeTime	General	FLOA	30	-	-
+DecalResource	MaxDecals	General	INT	14	-	-
+DecalResource	MaxSize	General	FLOA	24	-	-
+DecalResource	MinSize	General	FLOA	20	-	-
+DecalResource	RandomRotation	General	BOOL	1c	-	-
+DecalResource	Material	Rendering	ref Material	44	-	-
+DecalResource	SortMode	Rendering	SRTM	-	004a58f0	004a58e0
+DecalResource	SortOrder	Rendering	SRTO	-	004a58d0	004a58c0
+DestructibleObjectInstance	Explosive	General	ref ExplosiveInstance	124	-	-
+DestructibleObjectInstance	Resource	General	ref DestructibleObjectResource	188	-	001e3b20
+DestructibleObjectResource	DestructedCollisionResource	Collision	ref CollisionResource	2c	-	-
+DestructibleObjectResource	DestructionCollisionResource	Collision	ref CollisionResource	28	-	-
+DestructibleObjectResource	NormalCollisionResource	Collision	ref CollisionResource	24	-	-
+DestructibleObjectResource	ExplosiveResource	Effects	ref ExplosiveResource	84	-	-
+DestructibleObjectResource	GameEffectResource	Effects	ref GameEffectResource	34	-	-
+DestructibleObjectResource	ParticleSystemOrientation	Effects	MPRJ	40	-	-
+DestructibleObjectResource	ParticleSystemResource	Effects	ref ParticleSystemResource	30	-	-
+DestructibleObjectResource	SoundResource	Effects	ref SoundResource	80	-	-
+DestructibleObjectResource	BulletDamage	General	BOOL	8c	-	-
+DestructibleObjectResource	DestructedMeshResource	General	ref StaticMeshResource	14	-	-
+DestructibleObjectResource	DestructingHurts	General	BOOL	21	-	-
+DestructibleObjectResource	DestructionAnimation	General	ref SkeletonAnimationResource	1c	-	-
+DestructibleObjectResource	DestructionMesh	General	ref SkinnedMeshResource	18	-	-
+DestructibleObjectResource	GrenadeLightDamage	General	BOOL	8c	-	-
+DestructibleObjectResource	Health	General	FLOA	90	-	-
+DestructibleObjectResource	HoldDestructionAnim	General	BOOL	20	-	-
+DestructibleObjectResource	KnifeDamage	General	BOOL	8c	-	-
+DestructibleObjectResource	NormalMeshResource	General	ref StaticMeshResource	10	-	-
+DestructibleObjectResource	ObjectDamage	General	BOOL	8c	-	-
+DestructibleObjectResource	ProjectileDamage	General	BOOL	8c	-	-
+DestructibleObjectiveResource	DamageParticles	Effects	ref ParticleSystemResource	a8	-	-
+DestructibleObjectiveResource	Aural	Stimuli	FLOA	a4	-	-
+DestructibleObjectiveResource	Nodes	Stimuli	array FVC3	ac	-	-
+DestructibleObjectiveResource	Visual	Stimuli	FLOA	a0	-	-
+DifferenceAnimationResource	Additive	Animation	BOOL	30	-	-
+DifferenceAnimationResource	Animation1	Animation	struct c	18	-	-
+DifferenceAnimationResource	Animation2	Animation	struct c	24	-	-
+DifferenceAnimationResource	CompensateRoot	Animation	BOOL	31	-	-
+DirectionalAnimationResource	Animations	Animation	array struct 14	18	-	-
+DirectionalAnimationResource	CompensateRoot	Animation	BOOL	25	-	-
+DirectionalAnimationResource	DirectionalSource	Animation	STR	28	-	-
+DirectionalAnimationResource	SpeedSync	Animation	BOOL	24	-	-
+DirectionalLight3DSMax	Aspect	3DSMax	FLOA	110	-	003fe268
+DirectionalLight3DSMax	Falloff	3DSMax	FLOA	108	-	003fe218
+DirectionalLight3DSMax	Hotspot	3DSMax	FLOA	104	-	003fe1f0
+DirectionalLight3DSMax	Overshoot	3DSMax	BOOL	100	-	-
+DirectionalLight3DSMax	UseRectShape	3DSMax	BOOL	10c	-	003fe240
+DismountAreaInstance	EntityResource	General	ref EntityResource	148	-	-
+DismountAreaInstance	Resource	General	ref DismountAreaResource	144	-	-
+DismountAreaResource	ActiveByDefault	Settings	BOOL	1a	-	-
+DismountAreaResource	AllowDamage	Settings	BOOL	1b	-	-
+DismountAreaResource	AllowTurn	Settings	BOOL	18	-	-
+DismountAreaResource	DismountLength	Settings	FLOA	14	-	-
+DismountAreaResource	EntityResource	Settings	ref EntityResource	10	-	-
+DismountAreaResource	TeleportSoldier	Settings	BOOL	19	-	-
+DominationSwitchInstance	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+DominationSwitchInstance	Resource	General	ref DominationSwitchResource	cc	-	0043e500
+DominationSwitchResource	AwardTime	InitialSettings	FLOA	14	-	-
+DominationSwitchResource	Faction	InitialSettings	KZEF	10	-	-
+DominationSwitchResource	HelghastMesh	Resources	ref StaticMeshResource	18	-	-
+DominationSwitchResource	ISAMesh	Resources	ref StaticMeshResource	1c	-	-
+DominationSwitchResource	NeutralMesh	Resources	ref StaticMeshResource	20	-	-
+DominationSwitchResource	HelghastSwitchSound	Sounds	ref SoundResource	28	-	-
+DominationSwitchResource	ISASwitchSound	Sounds	ref SoundResource	24	-	-
+DominationSwitchResource	NeutralSwitchSound	Sounds	ref SoundResource	2c	-	-
+DynamicOmniLight	AmbientIntensity	Color	FLOA	ac	-	-
+DynamicOmniLight	Diffuse	Color	RGBA	a4	-	-
+DynamicOmniLight	Intensity	Color	FLOA	a8	-	-
+DynamicOmniLight	Range	Color	FLOA	a0	-	004b11a8
+EmplacedGun	HeadingRange	Aim	FRNG	2f8	-	-
+EntityResource	BaseModel	General	ref SkinnedMeshResource	10	-	-
+EntityResource	HitModel	General	array struct 40	20	-	-
+EntityResource	ModelSets	General	array struct 34	14	-	-
+EntityResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+EntitySoundResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+EntitySoundResource	Sounds	General	array ref SoundResource	10	-	-
+ExplosiveInstance	Resource	Resources	ref ExplosiveResource	60	-	-
+ExplosiveInstance	MaterialType	Settings	INT	68	-	-
+ExplosiveResource	Active	Settings	BOOL	18	-	-
+ExplosiveResource	AmmoType	Settings	EAMT	24	-	-
+ExplosiveResource	ArmorPiercingDamage	Settings	FLOA	34	-	-
+ExplosiveResource	Damage	Settings	FLOA	30	-	-
+ExplosiveResource	ExpansionSpeed	Settings	FLOA	2c	-	-
+ExplosiveResource	ExplosionRange	Settings	FLOA	28	-	-
+ExplosiveResource	FlashBang	Settings	BOOL	19	-	-
+ExplosiveResource	FuseTime	Settings	FLOA	20	-	-
+ExplosiveResource	GameEffect	Settings	ref GameEffectResource	14	-	-
+ExplosiveResource	MaterialID	Settings	INT	38	-	-
+ExplosiveResource	ObstaclesCheck	Settings	BOOL	1a	-	-
+ExplosiveResource	Explosion	Sounds	ref SoundResource	10	-	-
+ExpressionSetResource	Expressions	General	array ref FacialExpressionResource	14	-	-
+ExpressionSetResource	Neutral	General	ref FacialExpressionResource	10	-	-
+FacialExpressionResource	BlendShape	General	ref BlendShapeAnimationResource	10	-	-
+FacialExpressionResource	BoneAnimation	General	ref SkeletonAnimationResource	14	-	-
+FacialExpressionResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+FactionStatistics	GameModeSpecificPoints	General	INT	c	-	-
+FactionStatistics	Kills	General	INT	8	-	-
+FactionStatistics	Objectives	General	INT	10	-	-
+FadeInstance	Resource	General	ref FadeResource	c	-	-
+FadeResource	Duration	Settings	FLOA	10	-	-
+FadeResource	Faders	Settings	array ref FunctionResource	14	-	-
+FadeResource	Filter	Settings	ref PostProcessPreset	24	-	-
+FadeResource	FilterFader	Settings	ref FunctionResource	20	-	-
+FirstPerson	AimPitchRangeCrouched	Aim	FRNG	-	0045c8e8	0045c8b8
+FirstPerson	AimPitchRangeProne	Aim	FRNG	-	0045c948	0045c918
+FlagInstance	Resource	General	ref FlagResource	144	-	00264640
+FlagResource	DropSound	HelghastResources	ref SoundResource	38	-	-
+FlagResource	GrabSound	HelghastResources	ref SoundResource	34	-	-
+FlagResource	Icon	HelghastResources	ref Texture	40	-	-
+FlagResource	MeshCarried	HelghastResources	ref StaticMeshResource	30	-	-
+FlagResource	MeshStanding	HelghastResources	ref StaticMeshResource	2c	-	-
+FlagResource	WinSound	HelghastResources	ref SoundResource	3c	-	-
+FlagResource	DropSound	ISAResources	ref SoundResource	20	-	-
+FlagResource	GrabSound	ISAResources	ref SoundResource	1c	-	-
+FlagResource	Icon	ISAResources	ref Texture	28	-	-
+FlagResource	MeshCarried	ISAResources	ref StaticMeshResource	18	-	-
+FlagResource	MeshStanding	ISAResources	ref StaticMeshResource	14	-	-
+FlagResource	WinSound	ISAResources	ref SoundResource	24	-	-
+FlagResource	Mesh	NeutralResources	ref StaticMeshResource	10	-	-
+FlickerLight	Track	Animation	ref ObjectAnimationResource	f8	-	-
+FlickerLight	AnimateIntensity	General	BOOL	d0	-	-
+FlickerLight	JitterFactor	General	FLOA	d4	-	-
+FlickerLight	MaxIntensity	General	FLOA	e0	-	-
+FlickerLight	MinIntensity	General	FLOA	dc	-	-
+FlickerLight	SineAmplitude	General	FLOA	e8	-	-
+FlickerLight	SineBase	General	FLOA	ec	-	-
+FlickerLight	SineFrequency	General	FLOA	e4	-	-
+FlickerLight	SineWave	General	BOOL	d8	-	-
+FlickerLight	SmoothInterpolate	General	BOOL	f0	-	-
+FlickerLight	UpdateFrequency	General	FLOA	f4	-	-
+FloatAnimationResource	KeyFrames	Animation	array struct c	1c	-	-
+FloatAttributeAnimationResource	AttributeName	General	STR	28	-	-
+FunctionResource	Amplitude	General	FLOA	24	-	-
+FunctionResource	Offset	General	FLOA	28	-	-
+FunctionResource	Phase	General	FLOA	20	-	-
+FunctionResource	RandomType	General	RNDT	38	-	00450598
+FunctionResource	Samples	General	array struct c	2c	-	-
+FunctionResource	TimeRange	General	FRNG	18	-	-
+FunctionResource	Type	General	FNCT	10	-	00450588
+FunctionResource	WaveLength	General	FLOA	14	-	-
+GameEffectInstance	Resource	General	ref GameEffectResource	74	-	-
+GameEffectResource	Effects	General	array struct 70	10	-	-
+GameEffectResource	LightResource	General	ref LightResource	20	-	-
+GameEffectResource	RumbleResource	General	ref RumbleResource	1c	-	-
+GameEffectResource	AutoActivate	Settings	BOOL	24	-	-
+GameEffectResource	Delay	Settings	FLOA	28	-	-
+GameEffectResource	Loop	Settings	BOOL	2c	-	-
+GameEffectResource	Pause	Settings	FLOA	30	-	-
+GameEffectResource	StreamingRange	Settings	FLOA	34	-	-
+GameEffectResource	Unremovable	Settings	BOOL	2d	-	-
+GamePlayInfo	KillLimit	Battlefields	EKIL	208	-	-
+GamePlayInfo	TimeLimit	Battlefields	ET_L	1f8	-	-
+GamePlayInfo	AutoSave	GameSettings	BOOL	1d8	-	-
+GameSystem	EffectsVolume	AudioSettings	FLOA	44	-	-
+GameSystem	MusicVolume	AudioSettings	FLOA	40	-	-
+GameSystem	SpeakerSetup	AudioSettings	SSTP	3c	-	-
+GameSystem	SpeechVolume	AudioSettings	FLOA	48	-	-
+GameSystem	SubTitles	AudioSettings	BOOL	179	-	-
+GameSystem	RumbleEnable	ControllerSettings	BOOL	4c	-	-
+GameSystem	BuddyToEnemy	DamageModifiers	FLOA	118	-	-
+GameSystem	BuddyToPlayer	DamageModifiers	FLOA	11c	-	-
+GameSystem	EnemyToBuddy	DamageModifiers	FLOA	108	-	-
+GameSystem	EnemyToEnemy	DamageModifiers	FLOA	114	-	-
+GameSystem	EnemyToFriendly	DamageModifiers	FLOA	110	-	-
+GameSystem	EnemyToPlayer	DamageModifiers	FLOA	10c	-	-
+GameSystem	FriendlyToEnemy	DamageModifiers	FLOA	128	-	-
+GameSystem	FriendlyToFriendly	DamageModifiers	FLOA	124	-	-
+GameSystem	FriendlyToPlayer	DamageModifiers	FLOA	120	-	-
+GameSystem	PlayerToBuddy	DamageModifiers	FLOA	100	-	-
+GameSystem	PlayerToEnemy	DamageModifiers	FLOA	fc	-	-
+GameSystem	PlayerToFriendly	DamageModifiers	FLOA	104	-	-
+GameSystem	DebugHitInfo	Overrides	BOOL	12e	-	-
+GameSystem	DebugVictoryStat	Overrides	BOOL	12f	-	-
+GameSystem	FriendlyFire	Overrides	BOOL	12c	-	-
+GameSystem	GodMode	Overrides	BOOL	12d	-	-
+GameSystem	QuitGame	Overrides	BOOL	4d	-	001c1fd0
+GameSystem	ShowCoordinates	Overrides	BOOL	132	-	-
+GameSystem	ShowLockCircle	Overrides	BOOL	130	-	-
+GameSystem	ShowSpreadCircle	Overrides	BOOL	131	-	-
+GameSystem	Aspect	VideoSettings	VSPT	34	-	001c2018
+GameSystem	VideoMode	VideoSettings	VMDE	30	-	001c1ff0
+Grass	AlignWithNormal	General	FLOA	13c	-	-
+Grass	DensityCutOff	General	INT	130	-	-
+Grass	MaxAnimateDistance	General	FLOA	138	-	-
+Grass	MaxViewDistance	General	FLOA	134	-	-
+Grass	MaximumScaling	General	FLOA	148	-	-
+Grass	MaximumWindAngle	General	FLOA	14c	-	-
+Grass	MinimumScaling	General	FLOA	144	-	-
+Grass	NormalJitter	General	FLOA	140	-	-
+Grass	ObjectDensity	General	FLOA	12c	-	-
+Grass	Resource	General	ref StaticMeshResource	128	-	-
+Grass	AABB	Generated	BBOX	dc	-	-
+Grass	DrawBounds	Generated	BBOX	f4	-	-
+Grass	GrassInstances	Generated	array struct 20	d0	-	-
+Grass	Nodes	Generated	array struct c	c4	-	-
+Grass	SortMode	Sorting	SRTM	-	00500b28	00500b08
+Grass	SortOrder	Sorting	INT	-	00500ac8	00500a88
+GuidedProjectileInstance	Beeping	Sounds	ref SoundInstance	20c	-	-
+GuidedProjectileInstance	Flying	Sounds	ref SoundInstance	208	-	-
+GuidedProjectileResource	MaxTurnSpeed	Settings	FLOA	70	-	-
+GuidedProjectileResource	ViewConeAngle	Settings	FLOA	6c	-	-
+GuidedProjectileResource	BeepingSound	Sounds	ref SoundResource	68	-	-
+GuidedProjectileResource	Flying	Sounds	ref SoundResource	64	-	-
+Hakha	LightingBlendFactor	ActorRendering	FLOA	40	-	-
+Hakha	LightingColor	ActorRendering	RGBA	3c	-	-
+HandGrenadePickupResource	NumGrenades	Settings	INT	20	-	-
+HealthPickupResource	Health	Settings	FLOA	20	-	-
+HomeBaseInstance	Height	General	FLOA	6c	-	00477930
+HomeBaseInstance	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+HomeBaseInstance	Radius	General	FLOA	68	-	00477920
+HomeBaseInstance	Resource	General	ref HomeBaseResource	64	-	00265538
+HomeBaseResource	Faction	Settings	KZEF	10	-	-
+HumanoidActor	CollisionRadius	Collision	FLOA	a8	-	-
+HumanoidActor	CrouchHeight	Collision	FLOA	300	-	-
+HumanoidActor	ProneHeight	Collision	FLOA	304	-	-
+HumanoidActor	StandHeight	Collision	FLOA	2fc	-	-
+HumanoidActor	Head	DamageModifiers	FLOA	314	-	-
+HumanoidActor	LeftArm	DamageModifiers	FLOA	318	-	-
+HumanoidActor	LeftLeg	DamageModifiers	FLOA	320	-	-
+HumanoidActor	RightArm	DamageModifiers	FLOA	31c	-	-
+HumanoidActor	RightLeg	DamageModifiers	FLOA	324	-	-
+HumanoidActor	Torso	DamageModifiers	FLOA	310	-	-
+HumanoidActor	Factor	FallDamage	FLOA	30c	-	-
+HumanoidActor	StartDistance	FallDamage	FLOA	308	-	-
+HumanoidActor	Footsteps	Stimuli	FLOA	464	-	-
+HumanoidActor	Speech	Stimuli	FLOA	468	-	-
+HumanoidActor	Visual	Stimuli	FLOA	45c	-	-
+HumanoidActorResource	ExpressionSetResource	General	ref ExpressionSetResource	30	-	-
+HumanoidActorResource	HeadFacialAnimation	General	ref SkinnedMeshResource	38	-	-
+HumanoidActorResource	HeadNormal	General	ref SkinnedMeshResource	34	-	-
+HurtAreaInstance	Resource	General	ref HurtAreaResource	80	-	00453a38
+HurtAreaResource	Damage	General	FLOA	14	-	-
+HurtAreaResource	UpdateTime	General	FLOA	10	-	-
+InterleavedSoundStream	Filename	Sound	PATH	-	004f2540	004f2520
+InterleavedSoundStream	Looping	Sound	BOOL	-	004f2578	004f2568
+InterleavedSoundStream	Names	Sound	array STR	e4	-	-
+InterleavedSoundStream	Resources	Sound	array PATH	f0	-	-
+KinMaterialInfoResource	BlocksBullets	Characteristics	BOOL	14	-	-
+KinMaterialInfoResource	BlocksProjectiles	Characteristics	BOOL	14	-	-
+KinMaterialInfoResource	DeviationAngle	Characteristics	FLOA	18	-	-
+KinMaterialInfoResource	IsWater	Characteristics	BOOL	14	-	-
+KinMaterialInfoResource	NeedsPassCounter	Characteristics	BOOL	14	-	-
+KinMaterialInfoResource	MaterialType	General	UNT2	10	-	-
+KinMaterialInfoResource	ContactParticles	Helghast	ref ParticleSystemResource	28	-	-
+KinMaterialInfoResource	MovementParticles	Helghast	ref ParticleSystemResource	2c	-	-
+KinMaterialInfoResource	MovementSound	Helghast	ref SoundResource	30	-	-
+KinMaterialInfoResource	ContactParticles	ISA	ref ParticleSystemResource	34	-	-
+KinMaterialInfoResource	MovementParticles	ISA	ref ParticleSystemResource	38	-	-
+KinMaterialInfoResource	MovementSound	ISA	ref SoundResource	3c	-	-
+KinMaterialInfoResource	StanceCrouch	SpeedModifier	FLOA	20	-	-
+KinMaterialInfoResource	StanceProne	SpeedModifier	FLOA	24	-	-
+KinMaterialInfoResource	StanceStand	SpeedModifier	FLOA	1c	-	-
+KinMaterialInfoResource	Ammo	Weapons	struct 34	40	-	-
+Ladder	Enabled	General	BOOL	1b0	-	-
+Ladder	Height	General	INT	104	-	-
+Ladder	Resource	General	ref LadderResource	100	-	-
+Ladder	ReversedTopMount	General	BOOL	108	-	-
+LadderResource	Height	Settings	INT	10	-	-
+LadderResource	ReversedTopMount	Settings	BOOL	14	-	-
+LaserChargePickupResource	NumCharges	Settings	INT	20	-	-
+LaserDesignatorInstance	LaserDot	Resources	ref LaserDot	70	-	-
+LaserDesignatorInstance	Resource	Resources	ref LaserDesignatorResource	50	-	-
+LaserDesignatorResource	LaserBeamTexture	Resources	ref Texture	18	-	-
+LaserDesignatorResource	LaserDotMaterial	Resources	ref Material	1c	-	-
+LaserDesignatorResource	DesignationTime	Settings	FLOA	10	-	-
+LaserDesignatorResource	LaserRange	Settings	FLOA	14	-	-
+LaserDot	Material	Settings	ref Material	c4	-	-
+LaserSensorResource	LaserBeamTexture	Resources	ref Texture	48	-	-
+LaserSensorResource	LaserBeamTransparency	Settings	FLOA	44	-	-
+LaserSensorResource	LaserBeamWidth	Settings	FLOA	40	-	-
+Light	Ambient	Color	RGBA	a8	-	-
+Light	Diffuse	Color	RGBA	a4	-	-
+Light	Intensity	Color	FLOA	ac	-	00330c20
+Light	FalloffType	General	FALL	b8	-	00330c50
+Light	LitFlag	General	LITF	b4	-	00330bd8
+Light	CastDynamicShadows	Interactivity	BOOL	b1	-	-
+Light	CastStaticShadows	Interactivity	BOOL	b0	-	-
+Light3DSMax	DecayRadius	3DSMax	FLOA	d8	-	003fda28
+Light3DSMax	FarRangeEnd	3DSMax	FLOA	d4	-	003fd9c8
+Light3DSMax	FarRangeStart	3DSMax	FLOA	d0	-	003fd968
+Light3DSMax	NearRangeEnd	3DSMax	FLOA	c8	-	003fd8d8
+Light3DSMax	NearRangeStart	3DSMax	FLOA	c4	-	003fd878
+Light3DSMax	UseFarRange	3DSMax	BOOL	cc	-	003fd938
+Light3DSMax	UseNearRange	3DSMax	BOOL	c0	-	003fd848
+LightResource	Color	General	RGBA	18	-	-
+LightResource	Duration	General	FLOA	10	-	-
+LightResource	IntensityFunction	General	ref FunctionResource	34	-	-
+LightResource	LightIntensity	General	FRNG	1c	-	-
+LightResource	LightRange	General	FRNG	24	-	-
+LightResource	Looping	General	BOOL	14	-	-
+LightResource	RangeFunction	General	ref FunctionResource	30	-	-
+LightResource	VisibleThreshold	General	FLOA	2c	-	-
+LightZone	FadeDistance	General	FLOA	54	-	-
+LightZone	Lights	General	array ref LightingObject	48	-	00336a48
+LightZone	Priority	General	INT	58	-	-
+LightZone	Shapes	General	array struct 50	24	-	-
+LightZone	VolumeDescriptions	General	array STR	c	-	-
+LightingManager	MaxLights	General	INT	28	-	004b1b20
+LightingManager	MaxProjectors	General	INT	2c	-	003336c0
+LinkedStaticMeshResource	BoneName	LinkedObject	STR	70	-	-
+LinkedStaticMeshResource	HierarchicalVisibility	LinkedObject	BOOL	78	-	-
+LinkedStaticMeshResource	LocalMatrix	LinkedObject	MPRJ	30	-	-
+LinkedStaticMeshResource	StaticMesh	LinkedObject	ref StaticMeshResource	24	-	-
+LipSyncAnimationResource	BlendShapeAnimation	General	ref BlendShapeAnimationResource	14	-	-
+LipSyncAnimationResource	BoneAnimation	General	ref SkeletonAnimationResource	10	-	-
+LodSkinnedMeshResource	LODInfo	General	array FLOA	30	-	-
+LodSkinnedMeshResource	LODMeshes	General	array ref SkinnedMeshResource	24	-	-
+LodStaticMeshResource	LODInfo	General	array FLOA	2c	-	-
+LodStaticMeshResource	LODMeshes	General	array ref StaticMeshResource	20	-	-
+Luger	HeatvisionFilter	Filters	ref PostProcessPreset	3c	-	-
+Luger	DrawMaterial	HeatVision	ref Material	4c	-	-
+Luger	GlowTexture	HeatVision	ref Texture	58	-	-
+Luger	PaletteTexture	HeatVision	ref Texture	5c	-	-
+Luger	VehicleMaterial	HeatVision	ref Material	54	-	-
+Luger	WeaponMaterial	HeatVision	ref Material	50	-	-
+Luger	HeatVisionOn	Sounds	ref SoundResource	6c	-	-
+Luger	HeatVisionTurnOff	Sounds	ref SoundResource	68	-	-
+Luger	HeatVisionTurnOn	Sounds	ref SoundResource	64	-	-
+Luger	KnifeAttack	Sounds	ref SoundResource	60	-	-
+Material	Layers	General	array struct 90	1c	-	-
+Material	MaterialType	General	UNT1	2b	-	-
+MenuCharacterSelect	FadeInSpeed	General	FLOA	100	-	-
+MenuCharacterSelect	FadeOutSpeed	General	FLOA	fc	-	-
+MenuCharacterSelectResource	AcceptBlendShape	General	array ref BlendShapeAnimationResource	48	-	-
+MenuCharacterSelectResource	AcceptDuration	General	FLOA	60	-	-
+MenuCharacterSelectResource	EnterBlendShape	General	array ref BlendShapeAnimationResource	30	-	-
+MenuCharacterSelectResource	IdleBlendShape	General	array ref BlendShapeAnimationResource	3c	-	-
+MenuCharacterSelectResource	RejectBlendShape	General	array ref BlendShapeAnimationResource	54	-	-
+MeshResource	CastDynamicShadows	Lighting	BOOL	-	004a7378	004a7308
+MeshResource	CastStaticShadows	Lighting	BOOL	-	004a7360	004a72e8
+MeshResource	LightmapDensityFactor	Lighting	FLOA	18	-	-
+MeshResource	Prelit	Lighting	BOOL	-	004a7348	004a72c8
+MeshResource	ReceivesDynamicShadows	Lighting	BOOL	-	004a7388	004a7328
+MeshResource	SortMode	Sorting	SRTM	-	004a72b8	004a7298
+MeshResource	SortOrder	Sorting	SRTO	-	004a7280	004a7260
+MeshResource	MaximumVisibleDistance	Visibility	FLOA	1c	-	-
+MultiAnimationResource	Animations	Animation	array ref ObjectAnimationResource	1c	-	-
+MultiMuzzleFlashResource	Flashes	General	array ref MuzzleFlashResource	30	-	-
+MultiMuzzleFlashResource	PreventRecurrence	General	BOOL	2c	-	-
+MultiSkinnedMeshResource	Parts	General	array ref SkinnedMeshResource	3c	-	-
+MultiStaticMeshInstance	BoundingBox	General	BBOX	6c	-	-
+MultiStaticMeshInstance	Instances	General	array struct 50	60	-	-
+MultiStaticMeshResource	Parts	General	array ref StaticMeshResource	38	-	-
+MultiTrigger	Operation	Logic	KZLO	78	-	-
+MuteGroup	Slots	General	INT	10	-	-
+MuzzleFlashInstance	Light	Instances	ref LightingObject	110	-	-
+MuzzleFlashResource	MeshResources	General	array ref StaticMeshResource	20	-	-
+MuzzleFlashResource	AttackDuration	Light	FLOA	14	-	-
+MuzzleFlashResource	Color	Light	RGBA	1c	-	-
+MuzzleFlashResource	DecayDuration	Light	FLOA	18	-	-
+MuzzleFlashResource	Radius	Light	FLOA	10	-	-
+ObjectAnimationResource	Duration	General	FLOA	18	-	-
+ObjectMoveFunction	Duration	MoveOptions	FLOA	2c	-	-
+ObjectMoveFunction	EntityToMove	MoveOptions	ref Entity	1c	-	-
+ObjectMoveFunction	MoveTranslation	MoveOptions	FVC3	20	-	-
+ObjectMoveFunction	SmoothSlide	MoveOptions	BOOL	30	-	-
+Occluder	Polygon	OccluderDescription	SPLG	10	-	-
+PartialSkeletonAnimationResource	Additive	Animation	BOOL	20	-	-
+PartialSkeletonAnimationResource	Animation	Animation	ref SkeletonBaseAnimationResource	18	-	-
+PartialSkeletonAnimationResource	BlendAmountSource	Animation	STR	28	-	-
+PartialSkeletonAnimationResource	BoneSetFlags	Animation	INT	1c	-	-
+PartialSkeletonAnimationResource	CompensateRoot	Animation	BOOL	21	-	-
+PartialSkeletonAnimationResource	Speed	Animation	FLOA	24	-	-
+ParticleEmitter	Orientation	General	MPRJ	-	00320700	003206d0
+ParticleEmitter	Burst	Settings	FLOA	-	00320620	00320468
+ParticleEmitter	BurstVar	Settings	FLOA	-	00320630	00320478
+ParticleEmitter	Delay	Settings	FLOA	-	00320600	00320448
+ParticleEmitter	DelayVar	Settings	FLOA	-	00320610	00320458
+ParticleEmitter	Duration	Settings	FLOA	-	00320660	003204a8
+ParticleEmitter	DurationVar	Settings	FLOA	-	00320670	003204b8
+ParticleEmitter	EmitAxis	Settings	EAXS	-	00320590	003203d8
+ParticleEmitter	EmitInversed	Settings	BOOL	-	00320530	00320318
+ParticleEmitter	EmitOnSurface	Settings	BOOL	-	00320548	00320348
+ParticleEmitter	Height	Settings	FLOA	-	003206a0	003204e8
+ParticleEmitter	Length	Settings	FLOA	-	00320680	003204c8
+ParticleEmitter	NumberOfStartParticles	Settings	INT	-	003206c0	00320508
+ParticleEmitter	OffAxis	Settings	FLOA	-	003205a0	003203e8
+ParticleEmitter	OffAxisVar	Settings	FLOA	-	003205b0	003203f8
+ParticleEmitter	OffPlane	Settings	FLOA	-	003205c0	00320408
+ParticleEmitter	OffPlaneVar	Settings	FLOA	-	003205d0	00320418
+ParticleEmitter	ParticleRate	Settings	FLOA	-	003205e0	00320428
+ParticleEmitter	ParticleRateVar	Settings	FLOA	-	003205f0	00320438
+ParticleEmitter	Pause	Settings	FLOA	-	00320640	00320488
+ParticleEmitter	PauseVar	Settings	FLOA	-	00320650	00320498
+ParticleEmitter	SetRotation	Settings	BOOL	-	00320578	003203a8
+ParticleEmitter	SingleShot	Settings	BOOL	-	00320560	00320378
+ParticleEmitter	Spherical	Settings	BOOL	-	00320518	003202e8
+ParticleEmitter	VelocityFactor	Settings	FLOA	-	003206b0	003204f8
+ParticleEmitter	Width	Settings	FLOA	-	00320690	003204d8
+ParticleEventFunction	EmittersDuration	EventOptions	FLOA	2c	-	-
+ParticleEventFunction	EmittersStart	EventOptions	BOOL	28	-	-
+ParticleEventFunction	EventReceivers	EventOptions	array ref ParticleSystemInstance	1c	-	-
+ParticleModifierCollision	Bounce	Attributes	struct c	14	-	-
+ParticleModifierCollision	DieOnImpact	Attributes	BOOL	20	-	-
+ParticleModifierCollision	Height	Attributes	FLOA	2c	-	-
+ParticleModifierCollision	ImpactParticles	Attributes	ptr ParticleSystemInstance	34	-	-
+ParticleModifierCollision	Length	Attributes	FLOA	24	-	-
+ParticleModifierCollision	Spherical	Attributes	BOOL	21	-	-
+ParticleModifierCollision	Width	Attributes	FLOA	28	-	-
+ParticleModifierCollision	WorldNode	Attributes	ptr WorldNode	30	-	-
+ParticleModifierColor	Color0	Attributes	RGBA	14	-	-
+ParticleModifierColor	Color1	Attributes	RGBA	18	-	-
+ParticleModifierColor	Color2	Attributes	RGBA	1c	-	-
+ParticleModifierColor	Color3	Attributes	RGBA	20	-	-
+ParticleModifierColor	Color4	Attributes	RGBA	24	-	-
+ParticleModifierColor	SizeTime1	Attributes	FLOA	28	-	-
+ParticleModifierColor	SizeTime2	Attributes	FLOA	2c	-	-
+ParticleModifierColor	SizeTime3	Attributes	FLOA	30	-	-
+ParticleModifierLighting	GridSize	Attributes	FLOA	14	-	-
+ParticleModifierPhysics	Friction	Attributes	FLOA	20	-	-
+ParticleModifierPhysics	GravityX	Attributes	FLOA	14	-	-
+ParticleModifierPhysics	GravityY	Attributes	FLOA	18	-	-
+ParticleModifierPhysics	GravityZ	Attributes	FLOA	1c	-	-
+ParticleModifierPhysics	FrictionTable	FrictionGraph	BOOL	24	-	-
+ParticleModifierPhysics	FrictionTime0	FrictionGraph	FVC2	28	-	-
+ParticleModifierPhysics	FrictionTime1	FrictionGraph	FVC2	30	-	-
+ParticleModifierPhysics	FrictionTime2	FrictionGraph	FVC2	38	-	-
+ParticleModifierPhysics	FrictionTime3	FrictionGraph	FVC2	40	-	-
+ParticleModifierPhysics	FrictionTime4	FrictionGraph	FVC2	48	-	-
+ParticleModifierRotation2D	RotationFriction	Attributes	FLOA	20	-	-
+ParticleModifierRotation2D	RotationVelocity	Attributes	struct c	14	-	-
+ParticleModifierSize	FunctionData	Attributes	struct 80	20	-	-
+ParticleModifierSize	Simple	Attributes	BOOL	a0	-	-
+ParticleSystemInstance	Active	General	BOOL	c4	-	-
+ParticleSystemInstance	AutoDisable	General	BOOL	c5	-	-
+ParticleSystemInstance	Resource	General	ref ParticleSystemResource	c8	-	00314488
+ParticleSystemResource	ColorValue	Color	RGBA	-	004a9470	004a9420
+ParticleSystemResource	HeatEmitting	Color	FLOA	10c	-	-
+ParticleSystemResource	Orientation	General	MPRJ	c0	-	-
+ParticleSystemResource	LifeValue	Life	FLOA	-	004a9430	004a93e0
+ParticleSystemResource	LifeVar	Life	FLOA	-	004a94c0	004a9480
+ParticleSystemResource	Emitters	Objects	array ref ParticleEmitter	28	-	-
+ParticleSystemResource	Modifiers	Objects	array ref ParticleModifier	34	-	-
+ParticleSystemResource	Resources	Objects	array ref ParticleSystemResource	18	-	003197d0
+ParticleSystemResource	3D	Rendering	BOOL	44	-	-
+ParticleSystemResource	AxisLock	Rendering	EAXS	-	004a9510	004a9500
+ParticleSystemResource	DeltaU	Rendering	INT	58	-	004a9550
+ParticleSystemResource	DeltaV	Rendering	INT	5c	-	004a9560
+ParticleSystemResource	Lighting	Rendering	EPLT	-	004a9530	004a9520
+ParticleSystemResource	Material	Rendering	ref Material	50	-	004a9570
+ParticleSystemResource	NumAnims	Rendering	INT	54	-	004a9540
+ParticleSystemResource	PerParticleSortMode	Rendering	SRTM	-	004a9390	004a9380
+ParticleSystemResource	RandomFlipU	Rendering	BOOL	44	-	-
+ParticleSystemResource	RandomFlipV	Rendering	BOOL	44	-	-
+ParticleSystemResource	SortMode	Rendering	SRTM	-	004a9600	004a95d0
+ParticleSystemResource	SortOrder	Rendering	SRTO	-	004a9368	004a9338
+ParticleSystemResource	Stretch	Rendering	BOOL	44	-	-
+ParticleSystemResource	StretchFactor	Rendering	FLOA	48	-	-
+ParticleSystemResource	SubTexAnimFreq	Rendering	FLOA	ac	-	-
+ParticleSystemResource	SubTexAnimRandom	Rendering	BOOL	b0	-	-
+ParticleSystemResource	AngleValue	Rotation2D	FLOA	-	004a9450	004a9400
+ParticleSystemResource	AngleVar	Rotation2D	FLOA	-	004a94e0	004a94a0
+ParticleSystemResource	MaxParticles	Settings	INT	-	004a93d0	004a93b0
+ParticleSystemResource	ReSpawn	Settings	BOOL	-	004a93c0	004a93a0
+ParticleSystemResource	SingleShot	Settings	BOOL	24	-	-
+ParticleSystemResource	SizeValue	Size	FLOA	-	004a9460	004a9410
+ParticleSystemResource	SizeVar	Size	FLOA	-	004a94f0	004a94b0
+ParticleSystemResource	VelocityValue	Velocity	FLOA	-	004a9440	004a93f0
+ParticleSystemResource	VelocityVar	Velocity	FLOA	-	004a94d0	004a9490
+PathAnimationResource	KeyFrames	Animation	array struct 40	1c	-	-
+PathInstance	Resource	General	ref PathResource	64	-	-
+PathResource	Samples	General	array struct 30	10	-	-
+PeekAreaInstance	Resource	General	ref PeekAreaResource	144	-	-
+PeekAreaResource	CrouchAndPeekLeft	Settings	BOOL	12	-	-
+PeekAreaResource	CrouchAndPeekOver	Settings	BOOL	14	-	-
+PeekAreaResource	CrouchAndPeekRight	Settings	BOOL	13	-	-
+PeekAreaResource	StandAndPeekLeft	Settings	BOOL	10	-	-
+PeekAreaResource	StandAndPeekRight	Settings	BOOL	11	-	-
+PhysicsInstance	Bouncyness	Physics	FLOA	e8	-	-
+PhysicsInstance	Frozen	Physics	BOOL	-	004ab9b0	004ab980
+PhysicsInstance	Mass	Physics	FLOA	e4	-	-
+PhysicsMeshInstance	MeshOrientation	General	MPRJ	160	-	-
+PhysicsMeshInstance	MeshResource	General	ref StaticMeshResource	15c	-	00511a88
+PhysicsMeshInstance	VisualBounds	General	BBOX	144	-	-
+PhysicsObjectInstance	Resource	General	ref PhysicsObjectResource	144	-	004447a8
+PhysicsObjectResource	CollisionResource	Collision	ref CollisionResource	14	-	-
+PhysicsObjectResource	MeshResource	General	ref StaticMeshResource	10	-	-
+PhysicsObjectResource	Bounce	Physics	FLOA	1c	-	-
+PhysicsObjectResource	Mass	Physics	FLOA	18	-	-
+Pickup	AreaTrigger	Data	ref AreaTrigger	11c	-	-
+Pickup	MeshResource	Data	ref StaticMeshResource	114	-	00260270
+Pickup	TriggerFunction	Data	ref SendEventFunction	118	-	-
+Pickup	Resource	General	ref PickupResource	110	-	-
+PickupAmmo	NumClips	PickupOptions	INT	130	-	-
+PickupAmmo	WeaponType	PickupOptions	EWPT	134	-	-
+PickupHandGrenades	Amount	PickupOptions	INT	130	-	-
+PickupHealth	Health	PickupOptions	FLOA	130	-	-
+PickupLaserCharge	NumCharges	PickupOptions	INT	130	-	-
+PickupResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+PickupResource	HUDTexture	Settings	ref Texture	18	-	-
+PickupResource	MeshResource	Settings	ref StaticMeshResource	10	-	-
+PickupResource	PickupSound	Settings	ref SoundResource	14	-	-
+PickupResource	RespawnTime	Settings	FLOA	1c	-	-
+PlayAnimAreaInstance	Resource	General	ref PlayAnimAreaResource	140	-	-
+PlayAnimAreaResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+PlayAnimAreaResource	AnimationManager	Settings	ref AnimationStateManager	10	-	-
+PlayAnimAreaResource	AnimationVariables	Settings	array STR	14	-	-
+PlayableCharacter	Stamina	Effects	ref Texture	38	-	-
+PlayableCharacter	AmmoIcons	HUD	ref Texture	1c	-	-
+PlayableCharacter	HitOverlay	HUD	ref Texture	24	-	-
+PlayableCharacter	Icons	HUD	ref Texture	18	-	-
+PlayableCharacter	Multiplayer	HUD	ref Texture	2c	-	-
+PlayableCharacter	Parts	HUD	ref Texture	14	-	-
+PlayableCharacter	PickupTypeface	HUD	ref Typeface	20	-	-
+PlayableCharacter	Tutorial	HUD	ref Texture	28	-	-
+PlayableCharacter	BulletWhizzes	Sounds	ref SoundResource	10	-	-
+PlayableCharacter	LadderDown	Sounds	ref SoundResource	c	-	-
+PlayableCharacter	Decrease	Stamina	FLOA	30	-	-
+PlayableCharacter	Increase	Stamina	FLOA	34	-	-
+PlayerProfile	AutoLevel	ControllerConfig	BOOL	-	001d74a0	001d74c0
+PlayerProfile	AutoReload	ControllerConfig	BOOL	-	001d75a8	001d75c8
+PlayerProfile	CrouchToggle	ControllerConfig	BOOL	-	001d75f8	001d7618
+PlayerProfile	InvertLook	ControllerConfig	BOOL	-	001d74f0	001d7510
+PlayerProfile	LeftHanded	ControllerConfig	BOOL	-	001d7540	001d7560
+PlayerProfile	PitchSensitivity	ControllerConfig	FLOA	-	001d7698	001d76b8
+PlayerProfile	Vibration	ControllerConfig	BOOL	-	001d7450	001d7470
+PlayerProfile	YawSensitivity	ControllerConfig	FLOA	-	001d7648	001d7668
+Portal	Active	PortalDescription	BOOL	60	-	-
+Portal	BackZoneID	PortalDescription	INT	68	-	-
+Portal	FrontZoneID	PortalDescription	INT	64	-	-
+Portal	Polygon	PortalDescription	struct 50	10	-	-
+PostProcessPreset	Brightness	Colorize	FLOA	14	-	-
+PostProcessPreset	Contrast	Colorize	FLOA	10	-	-
+PostProcessPreset	HighlightColor	Colorize	RGBA	24	-	-
+PostProcessPreset	MidtoneColor	Colorize	RGBA	20	-	-
+PostProcessPreset	MixFactor	Colorize	FLOA	18	-	-
+PostProcessPreset	ShadowColor	Colorize	RGBA	1c	-	-
+PostProcessPreset	Strength	MotionBlur	FLOA	28	-	-
+PostProcessPreset	GrainSize	Noise	FLOA	30	-	-
+PostProcessPreset	Strength	Noise	FLOA	2c	-	-
+PostProcessPreset	Texture	Noise	ref Texture	34	-	-
+PoweredProjectileResource	IgnitionParticles	Render	ref ParticleSystemResource	70	-	-
+PoweredProjectileResource	Acceleration	Settings	FLOA	6c	-	-
+PoweredProjectileResource	IgnitionTime	Settings	FLOA	64	-	-
+PoweredProjectileResource	MaxSpeed	Settings	FLOA	68	-	-
+PoweredProjectileResource	Ignition	Sounds	ref SoundResource	74	-	-
+ProjectileInstance	ParticleTrail	Instances	ref ParticleSystemInstance	1e8	-	-
+ProjectileResource	DamageMultiplier	Helghast	FLOA	60	-	-
+ProjectileResource	Model	Render	ref StaticMeshResource	54	-	-
+ProjectileResource	Trail	Render	ref ParticleSystemResource	50	-	-
+ProjectileResource	AmmoType	Settings	EAMT	10	-	-
+ProjectileResource	ArmorPiercingDamage	Settings	FLOA	28	-	-
+ProjectileResource	BounceDamage	Settings	FLOA	2c	-	-
+ProjectileResource	BounceFactor	Settings	FVC2	38	-	-
+ProjectileResource	CheckObstacles	Settings	BOOL	17	-	-
+ProjectileResource	Damage	Settings	FLOA	24	-	-
+ProjectileResource	ExpansionSpeed	Settings	FLOA	20	-	-
+ProjectileResource	ExplodeOnImpact	Settings	BOOL	15	-	-
+ProjectileResource	ExplosionRange	Settings	FLOA	1c	-	-
+ProjectileResource	FlashBang	Settings	BOOL	16	-	-
+ProjectileResource	FuseTimer	Settings	FLOA	30	-	-
+ProjectileResource	Gravity	Settings	FLOA	18	-	-
+ProjectileResource	OrientateOnMoveVector	Settings	BOOL	14	-	-
+ProjectileResource	SafetyTimer	Settings	FLOA	34	-	-
+ProjectileResource	SlopeFactor	Settings	FVC2	40	-	-
+ProjectileResource	StickySensor	Settings	ref SensorResource	5c	-	-
+ProjectileResource	Bounce	Sounds	ref SoundResource	4c	-	-
+ProjectileResource	Explosion	Sounds	ref SoundResource	48	-	-
+Projector	AlphaModulate	General	UNT1	418	-	-
+Projector	BlendMode	General	LAYO	414	-	-
+Projector	BoundingBox	General	BBOX	a4	-	-
+Projector	ClipFrustum	General	BOOL	412	-	0033f350
+Projector	Matrix	General	MPRJ	3d0	-	-
+Projector	RepeatTexture	General	BOOL	410	-	004b8168
+Projector	TestBackFaces	General	BOOL	411	-	0033f320
+Projector	Texture	General	ref Texture	350	-	0033f268
+Projector	TextureName	General	STR	354	-	-
+ProximitySensorResource	DetectionRange	Settings	FLOA	40	-	-
+RadioMessage	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+RadioMessage	NextState	General	ref RadioMessage	1c	-	-
+RadioMessage	ShowSubtitles	General	BOOL	10	-	-
+RadioMessage	Soundname	General	STR	18	-	-
+RadioMessage	Subtitle	General	STR	14	-	-
+RagdollResource	ArmsSphereRadius	General	FLOA	a4	-	-
+RagdollResource	BodySphereRadius	General	FLOA	a0	-	-
+RagdollResource	ConstraintIterations	General	INT	bc	-	-
+RagdollResource	Drag	General	FLOA	b0	-	-
+RagdollResource	Gravity	General	FLOA	b4	-	-
+RagdollResource	HeadBone	General	STR	68	-	-
+RagdollResource	LeftFootBone	General	STR	90	-	-
+RagdollResource	LeftHandBone	General	STR	74	-	-
+RagdollResource	LeftLowerArmBone	General	STR	70	-	-
+RagdollResource	LeftLowerLegBone	General	STR	8c	-	-
+RagdollResource	LeftUpperArmBone	General	STR	6c	-	-
+RagdollResource	LeftUpperLegBone	General	STR	88	-	-
+RagdollResource	LegsSphereRadius	General	FLOA	a8	-	-
+RagdollResource	LowerBodyBone	General	STR	84	-	-
+RagdollResource	RagdollPoseMatrices	General	array MPRJ	58	-	-
+RagdollResource	RestDistanceFactor	General	FLOA	b8	-	-
+RagdollResource	RightFootBone	General	STR	9c	-	-
+RagdollResource	RightHandBone	General	STR	80	-	-
+RagdollResource	RightLowerArmBone	General	STR	7c	-	-
+RagdollResource	RightLowerLegBone	General	STR	98	-	-
+RagdollResource	RightUpperArmBone	General	STR	78	-	-
+RagdollResource	RightUpperLegBone	General	STR	94	-	-
+RagdollResource	Skeleton	General	ref Skeleton	54	-	-
+RagdollResource	StickConstraintIterations	General	INT	c0	-	-
+RagdollResource	TimeStep	General	FLOA	ac	-	-
+RagdollResource	UpperBodyBone	General	STR	64	-	-
+Rain	BaseParticles	RaindropParticles	INT	228	-	-
+Rain	Color	RaindropParticles	RGBA	d4	-	-
+Rain	Length	RaindropParticles	FLOA	d8	-	-
+Rain	WindgushParticles	RaindropParticles	INT	22c	-	-
+Rain	Direction	Wind	FVC3	210	-	-
+Rain	Erraticness	Wind	FLOA	c8	-	-
+Rain	Speed	Wind	FLOA	c0	-	-
+Rain	Stabilization	Wind	FLOA	cc	-	-
+Rain	Turbulence	Wind	FLOA	c4	-	-
+Rain	WindgushFrequency	Wind	FLOA	d0	-	-
+RandomFireObjectInstance	Enabled	General	BOOL	110	-	-
+RandomFireObjectInstance	Resource	General	ref RandomFireObjectResource	100	-	001e7c48
+RandomFireObjectResource	ClusterSweepHeadingAngle	AimParams	FLOA	50	-	-
+RandomFireObjectResource	ClusterSweepHeadingAngleVariation	AimParams	FLOA	54	-	-
+RandomFireObjectResource	ClusterSweepPitchAngle	AimParams	FLOA	48	-	-
+RandomFireObjectResource	ClusterSweepPitchAngleVariation	AimParams	FLOA	4c	-	-
+RandomFireObjectResource	MaxHeading	AimParams	FLOA	3c	-	-
+RandomFireObjectResource	MaxPitch	AimParams	FLOA	44	-	-
+RandomFireObjectResource	MinHeading	AimParams	FLOA	38	-	-
+RandomFireObjectResource	MinPitch	AimParams	FLOA	40	-	-
+RandomFireObjectResource	BurstDuration	FireClusterParams	FLOA	28	-	-
+RandomFireObjectResource	BurstDurationVariation	FireClusterParams	FLOA	2c	-	-
+RandomFireObjectResource	FireBurstsVariation	FireClusterParams	INT	24	-	-
+RandomFireObjectResource	InterBurstRnd	FireClusterParams	FLOA	34	-	-
+RandomFireObjectResource	InterBurstTime	FireClusterParams	FLOA	30	-	-
+RandomFireObjectResource	NumFireBursts	FireClusterParams	INT	20	-	-
+RandomFireObjectResource	InterClusterRnd	FireParams	FLOA	1c	-	-
+RandomFireObjectResource	InterClusterTime	FireParams	FLOA	18	-	-
+RandomFireObjectResource	NumBarrels	General	INT	14	-	-
+RandomFireObjectResource	WeaponFunctionResource	General	ref WeaponFunctionResource	10	-	-
+RandomSoundResource	AlternatingSamples	RandomSound	UINT	-	004f85f0	004f85e0
+RandomSoundResource	AvoidSampleRepeat	RandomSound	BOOL	a0	-	-
+RandomSoundResource	DummyPercentage	RandomSound	FLOA	-	004f8620	004f8600
+RandomSoundResource	Resources	RandomSound	array PATH	88	-	-
+RandomSoundResource	SoundResources	RandomSound	array ref SoundResource	94	-	-
+RegularStaticMeshResource	BoundingBox	MeshDescription	BBOX	20	-	-
+RenderZone	Color	Fog	RGBA	158	-	-
+RenderZone	Enabled	Fog	BOOL	144	-	-
+RenderZone	End	Fog	FLOA	14c	-	-
+RenderZone	EndDensity	Fog	FLOA	154	-	-
+RenderZone	Start	Fog	FLOA	148	-	-
+RenderZone	StartDensity	Fog	FLOA	150	-	-
+RenderZone	FilterName	GameSpecific	STR	164	-	-
+RenderZone	FadeDistance	General	FLOA	15c	-	-
+RenderZone	Priority	General	INT	160	-	-
+RenderZone	FarPlane	Render	FLOA	140	-	-
+Resource	LinearStorage	General	BOOL	-	0017f2e8	0017f2c8
+Resource	NoStreaming	General	BOOL	-	0017f278	0017f258
+ReverbZone	Delay	Reverb	INT	148	-	-
+ReverbZone	Feedback	Reverb	INT	14c	-	-
+ReverbZone	Type	Reverb	RVRB	140	-	-
+ReverbZone	Volume	Reverb	FLOA	144	-	-
+Rope	Enabled	General	BOOL	160	-	-
+Rope	Height	General	INT	104	-	00472040
+Rope	Resource	General	ref RopeResource	100	-	-
+RopeResource	Length	Settings	INT	10	-	-
+RumbleResource	BigMotorMultiplier	General	FLOA	2c	-	-
+RumbleResource	BigMotorResource	General	ref FunctionResource	24	-	-
+RumbleResource	Duration	General	FLOA	10	-	-
+RumbleResource	LocationType	General	LOCT	18	-	0044f108
+RumbleResource	LoopingMode	General	BOOL	14	-	-
+RumbleResource	MaxDistance	General	FLOA	20	-	-
+RumbleResource	MinDistance	General	FLOA	1c	-	-
+RumbleResource	SmallMotorMultiplier	General	FLOA	30	-	-
+RumbleResource	SmallMotorResource	General	ref FunctionResource	28	-	-
+ScriptCallFunction	FunctionName	ScriptOptions	STR	20	-	-
+ScriptCallFunction	ScriptName	ScriptOptions	STR	1c	-	-
+SendEventFunction	EventName	EventOptions	STR	2c	-	-
+SendEventFunction	EventReceivers	EventOptions	array ref CoreObject	1c	-	-
+SendEventFunction	SendEventToInstigator	EventOptions	BOOL	28	-	-
+SensorInstance	Animation	General	ref SimpleAnimatingSkinnedMeshInstance	158	-	-
+SensorInstance	Explosive	General	ref ExplosiveInstance	124	-	-
+SensorInstance	GroupID	General	INT	13c	-	-
+SensorInstance	Resource	General	ref SensorResource	100	-	00283320
+SensorResource	ActiveAnimation	Animation	ref SkeletonBaseAnimationResource	28	-	-
+SensorResource	DeactiveAnimation	Animation	ref SkeletonBaseAnimationResource	2c	-	-
+SensorResource	Model	Resources	ref MeshResource	10	-	-
+SensorResource	Explosive	Settings	ref ExplosiveResource	14	-	-
+SensorResource	FuseTimer	Settings	FLOA	24	-	-
+SensorResource	Health	Settings	FLOA	20	-	-
+SensorResource	On	Settings	BOOL	1c	-	-
+SensorResource	TriggeredByChoYan	Settings	BOOL	18	-	-
+SensorResource	TriggeredByEnemies	Settings	BOOL	18	-	-
+SensorResource	TriggeredByHakha	Settings	BOOL	18	-	-
+SensorResource	TriggeredByHelghast	Settings	BOOL	18	-	-
+SensorResource	TriggeredByIsa	Settings	BOOL	18	-	-
+SensorResource	TriggeredByLuger	Settings	BOOL	18	-	-
+SensorResource	TriggeredByTemplar	Settings	BOOL	18	-	-
+SensorResource	Activation	Sounds	ref SoundResource	34	-	-
+SensorResource	ActivationInterval	Sounds	FLOA	38	-	-
+SensorResource	Deactivation	Sounds	ref SoundResource	3c	-	-
+SensorResource	Humming	Sounds	ref SoundResource	30	-	-
+SentryBotActor	AimHeadingRange	Aim	FRNG	-	00457340	00457310
+SentryBotActor	AimPitchRange	Aim	FRNG	-	004573a0	00457370
+SentryBotActor	MaxAimHeadingSpeed	Aim	FLOA	-	00457260	00457240
+SentryBotActor	MaxAimPitchSpeed	Aim	FLOA	-	004572a0	00457280
+SentryBotActor	Static	Health	FLOA	-	00457440	00457410
+SentryBotActor	MaxTurnSpeed	Movement	FLOA	-	00457220	00457200
+SentryBotResource	DamageLevel1	ParticleFX	ref ParticleSystemResource	30	-	-
+SentryBotResource	DamageLevel2	ParticleFX	ref ParticleSystemResource	34	-	-
+SentryBotResource	Explosion	ParticleFX	ref ParticleSystemResource	38	-	-
+SentryBotResource	ExplosionDamage	Settings	FLOA	50	-	-
+SentryBotResource	MaterialName	Settings	STR	54	-	-
+SentryBotResource	Accelerate	SoundFX	ref SoundResource	4c	-	-
+SentryBotResource	Engine	SoundFX	ref SoundResource	40	-	-
+SentryBotResource	EngineBaseFrequency	SoundFX	FLOA	44	-	-
+SentryBotResource	EngineMaxFrequency	SoundFX	FLOA	48	-	-
+SentryBotResource	Explosion	SoundFX	ref SoundResource	3c	-	-
+SequentialSkeletonAnimationResource	Additive	Animation	BOOL	28	-	-
+SequentialSkeletonAnimationResource	Animations	Animation	array struct 10	18	-	-
+SequentialSkeletonAnimationResource	BoneSetFlags	Animation	INT	24	-	-
+Shape2D	Closed	General	BOOL	c4	-	004a7648
+Shape2D	Points	General	array FVC2	c8	-	004a7678
+Shape2DExtrusion	Height	General	FLOA	f0	-	004a77c8
+SimpleAnimatingSkinnedMeshInstance	BlendShapeAnimation	Animation	ref BlendShapeAnimationResource	198	-	-
+SimpleAnimatingSkinnedMeshInstance	DefaultAnimation	Animation	ref SkeletonBaseAnimationResource	18c	-	003af4c8
+SimpleSkeletonAnimationResource	Animation	Animation	ref SkeletonAnimationResource	18	-	-
+Skeleton	BoneSets	General	array STR	1c	-	-
+Skeleton	Hulls	General	array ref CollisionResource	10	-	-
+SkeletonAnimationBoneMap	BoneMap	General	array STR	8	-	-
+SkeletonAnimationResource	CompensateRoot	Alignment	BOOL	1c	-	-
+SkeletonAnimationResource	TotalDistance	Alignment	FVC3	20	-	-
+SkeletonAnimationResource	BoneMap	General	ref SkeletonAnimationBoneMap	2c	-	-
+SkeletonAnimationResource	Duration	General	FLOA	18	-	-
+SkinnedBlendShapeResource	FallbackResource	MeshDescription	ref SkinnedMeshResource	70	-	-
+SkinnedMeshInstance	Resource	General	ref SkinnedMeshResource	c4	-	003bc6b0
+SkinnedMeshResource	Skeleton	General	ref Skeleton	20	-	004e9298
+SkinnedMesh_BoneNode	BoneName	General	STR	64	-	-
+SkyScene	FarPlane	Camera	FLOA	3c	-	-
+SkyScene	NearPlane	Camera	FLOA	38	-	-
+SkyScene	MovingObjects	Objects	array ref WorldNode	2c	-	-
+SkyScene	NonmovingObjects	Objects	array ref WorldNode	20	-	-
+SoundInstance	AutoStart	Sound	BOOL	-	004f54d0	004f5498
+SoundInstance	FrequencyFactor	Sound	FLOA	-	004f5468	004f5458
+SoundInstance	Looping	Sound	ESLM	-	004f5488	004f5478
+SoundInstance	Mode	Sound	ESDM	-	004f5428	004f5418
+SoundInstance	Resource	Sound	ref SoundResource	-	004f5408	004f53e8
+SoundInstance	VolumeFactor	Sound	FLOA	-	004f5448	004f5438
+SoundManager	NoSound	General	BOOL	28	-	-
+SoundResource	MaxDist	LFE	FLOA	74	-	-
+SoundResource	MinDist	LFE	FLOA	70	-	-
+SoundResource	Resource	LFE	ref SoundResource	6c	-	-
+SoundResource	DefaultAngle	Sound	FLOA	-	004f7248	004f7210
+SoundResource	DefaultFrequencyFactor	Sound	FLOA	-	004f7280	004f7258
+SoundResource	DefaultLooping	Sound	BOOL	-	004f72a0	004f7290
+SoundResource	DefaultVolume	Sound	FLOA	-	004f7200	004f71e0
+SoundResource	Filename	Sound	PATH	-	004f7110	004f70f0
+SoundResource	MaxDSPDryWetRatio	Sound	FLOA	-	004f72d0	004f72b0
+SoundResource	MaxDist	Sound	FLOA	-	004f71d0	004f71c0
+SoundResource	MinDist	Sound	FLOA	-	004f71b0	004f71a0
+SoundResource	MuteGroup	Sound	ref MuteGroup	68	-	-
+SoundResource	PrebufferTime	Sound	INT	-	004f7198	004f7190
+SoundResource	RandomFrequencyDeviation	Sound	FLOA	-	004f7300	004f72e0
+SoundResource	Type	Sound	ESND	-	004f7160	004f7138
+SpawnPoint	Helghast	MultiplayerSettings	BOOL	70	-	-
+SpawnPoint	ISA	MultiplayerSettings	BOOL	70	-	-
+SpawnPoint	Actors	Spawnable	array STR	74	-	-
+SpotLight	ConeAngle	Color	FLOA	c0	-	00335498
+SpotLight	HotspotAngle	Color	FLOA	cc	-	00335528
+SpotLight3DSMax	Aspect	3DSMax	FLOA	120	-	003fee18
+SpotLight3DSMax	ConeAngle	3DSMax	FLOA	104	-	003fedf0
+SpotLight3DSMax	HotspotAngle	3DSMax	FLOA	100	-	003fedc8
+SpotLight3DSMax	Overshoot	3DSMax	BOOL	108	-	-
+SpotLight3DSMax	UseRectShape	3DSMax	BOOL	11c	-	003fee40
+StaticMesh	Resource	General	ref StaticMeshResource	54	-	-
+StaticMeshInstance	Resource	General	ref StaticMeshResource	c4	-	-
+TargetedProjectileResource	BeforeImpactTime	SfxTimers	FLOA	6c	-	-
+TargetedProjectileResource	Firing	Sounds	ref SoundResource	64	-	-
+TargetedProjectileResource	Incoming	Sounds	ref SoundResource	68	-	-
+Templar	LaserDesignator	Instances	ref LaserDesignatorInstance	4c	-	-
+Templar	GuidedMissile	Resources	ref ProjectileResource	3c	-	-
+Templar	LaserDesignator	Resources	ref LaserDesignatorResource	40	-	-
+Templar	LaserCharges	Settings	INT	48	-	-
+Templar	ProjectileSpeed	Settings	FLOA	44	-	-
+Texture	PS2Mip1Distance	General	FLOA	10	-	-
+Texture	PS2MipMapL	General	INT	14	-	-
+Texture	TextureFile	General	STR	18	-	-
+TextureManager	MaximumTextureSize	General	INT	28	-	-
+TextureProjector	FOV	General	FLOA	420	-	004b8298
+TextureProjector	FarDistance	General	FLOA	430	-	004b8358
+TextureProjector	Height	General	FLOA	428	-	004b82f8
+TextureProjector	NearDistance	General	FLOA	42c	-	004b8328
+TextureProjector	Perspective	General	BOOL	444	-	004b8388
+TextureProjector	Width	General	FLOA	424	-	004b82c8
+TextureProjector	Offset	Texture	FVC3	438	-	004b83b8
+TextureProjector	Scale	Texture	FLOA	434	-	004b8400
+TextureProjector	Active	Volumetric	BOOL	445	-	0033fce0
+TextureProjector	AlphaModulate	Volumetric	UNT1	44c	-	0033fd00
+TextureProjector	NumSlices	Volumetric	UINT	448	-	0033fcf0
+ThirdPersonHumanoidActor	DefaultSpeedMult	Animation	FLOA	53c	-	-
+ThirdPersonHumanoidActor	MaxTurnSpeedMult	Animation	FLOA	54c	-	-
+ThirdPersonHumanoidActor	MinTurnSpeedMult	Animation	FLOA	548	-	-
+ThirdPersonHumanoidActor	MoveSpeedMult	Animation	FLOA	540	-	-
+ThirdPersonHumanoidActor	ReloadSpeedMult	Animation	FLOA	544	-	-
+ThirdPersonHumanoidActor	MaxMoveSpeedChange	Movement	FLOA	550	-	-
+TimeMappedSkeletonAnimationResource	Additive	Animation	BOOL	2c	-	-
+TimeMappedSkeletonAnimationResource	Animation	Animation	ref SkeletonBaseAnimationResource	18	-	-
+TimeMappedSkeletonAnimationResource	BoneSetFlags	Animation	INT	28	-	-
+TimeMappedSkeletonAnimationResource	CompensateRoot	Animation	BOOL	38	-	-
+TimeMappedSkeletonAnimationResource	Duration	Animation	FLOA	34	-	-
+TimeMappedSkeletonAnimationResource	TimeMappingSource	Animation	STR	30	-	-
+TimeMappedSkeletonAnimationResource	TimeMapping	Animation	array struct c	1c	-	004ec1f0
+ToggleObject	ToggleDownAnimation	Animation	ref SkeletonBaseAnimationResource	1b8	-	-
+ToggleObject	ToggleUpAnimation	Animation	ref SkeletonBaseAnimationResource	1b4	-	-
+ToggleObject	GameEffectInstance	Effects	ref GameEffectInstance	1cc	-	-
+ToggleObject	GameEffectResource	Effects	ref GameEffectResource	1c8	-	-
+ToggleObject	TriggerOnDown	Effects	BOOL	1c5	-	-
+ToggleObject	TriggerOnUp	Effects	BOOL	1c4	-	-
+ToggleObject	ToggleDownSound	Sound	ref SoundResource	1c0	-	-
+ToggleObject	ToggleUpSound	Sound	ref SoundResource	1bc	-	-
+Trigger	ToggleMode	AdvancedTriggerOptions	BOOL	24	-	-
+Trigger	TriggerFlank	AdvancedTriggerOptions	KZFT	28	-	-
+Trigger	PreTriggerDelay	Timing	FLOA	2c	-	-
+Trigger	PreTriggerDelayRandom	Timing	FLOA	30	-	-
+Trigger	ResetDelay	Timing	FLOA	3c	-	-
+Trigger	ResetDelayRandom	Timing	FLOA	40	-	-
+Trigger	TriggerDuration	Timing	FLOA	34	-	-
+Trigger	TriggerDurationRandom	Timing	FLOA	38	-	-
+Trigger	AllowedActivationCount	TriggerOptions	INT	20	-	-
+Trigger	Enabled	TriggerOptions	BOOL	1c	-	-
+TriggeredFunction	InputTriggers	TriggerOptions	array ref Trigger	10	-	-
+Typeface	Styles	General	array ref TypefaceStyle	10	-	-
+TypefaceStyle	Color	General	RGBA	20	-	-
+TypefaceStyle	Font	General	ref Font	10	-	-
+TypefaceStyle	ImageMap	General	ref Font	14	-	-
+TypefaceStyle	ImageMapOffset	General	FVC2	18	-	-
+TypefaceStyle	Color	Shadow	RGBA	2c	-	-
+TypefaceStyle	Offset	Shadow	FVC2	24	-	-
+UseArea	Enabled	General	BOOL	118	-	-
+UseArea	Extents	General	FVC3	11c	-	-
+VaultAreaInstance	Resource	General	ref VaultAreaResource	130	-	-
+VaultAreaInstance	OneWay	VaultConfiguration	BOOL	134	-	-
+VaultAreaResource	OneDirection	Settings	BOOL	10	-	-
+VehicleBase	Chassis	DamageModifiers	FLOA	2b8	-	-
+VehicleBase	MainGun	DamageModifiers	FLOA	2bc	-	-
+VehicleBaseResource	BaseEmittingModifier	Effects	FLOA	5c	-	-
+VehicleBaseResource	EngineBaseFrequency	Effects	FLOA	50	-	-
+VehicleBaseResource	EngineMaxFrequency	Effects	FLOA	54	-	-
+VehicleBaseResource	EngineSound	Effects	ref SoundResource	48	-	-
+VehicleBaseResource	EngineSoundLow	Effects	ref SoundResource	4c	-	-
+VehicleBaseResource	HeavyDamageParticles	Effects	ref ParticleSystemResource	44	-	-
+VehicleBaseResource	MaxEmittingModifier	Effects	FLOA	60	-	-
+VehicleBaseResource	MediumDamageParticles	Effects	ref ParticleSystemResource	40	-	-
+VehicleBaseResource	MovementEffect	Effects	ref GameEffectResource	58	-	-
+VehicleBaseResource	AttachedObjects	General	array ref Resource	68	-	-
+VehicleBaseResource	ClaimsWaypoints	General	BOOL	30	-	-
+VehicleBaseResource	ClearAttached	General	BOOL	3c	-	-
+VehicleBaseResource	DestructableObjectResource	General	ref DestructibleObjectResource	80	-	-
+VehicleBaseResource	IsArmored	General	BOOL	64	-	-
+VehicleBaseResource	MountPointDeclares	General	array STR	74	-	-
+VehicleBaseResource	RumbleResource	General	ref RumbleResource	84	-	-
+VehicleBaseResource	Aural	Stimuli	FLOA	34	-	-
+VehicleBaseResource	Visual	Stimuli	FLOA	38	-	-
+WeaponFunctionInstance	Resource	Settings	ref WeaponFunctionResource	8	-	-
+WeaponFunctionResource	ArmorPiercingDamage	Ammo	FLOA	48	-	-
+WeaponFunctionResource	ArtilleryRadius	Ammo	FLOA	6c	-	-
+WeaponFunctionResource	ClipBasedReload	Ammo	BOOL	54	-	-
+WeaponFunctionResource	ClipSize	Ammo	INT	50	-	-
+WeaponFunctionResource	Damage	Ammo	FLOA	40	-	-
+WeaponFunctionResource	DoubleTroubleClip	Ammo	BOOL	55	-	-
+WeaponFunctionResource	LaserDesignator	Ammo	ref LaserDesignatorResource	1b8	-	-
+WeaponFunctionResource	LockBeamTexture	Ammo	ref Texture	74	-	-
+WeaponFunctionResource	LockTime	Ammo	FLOA	70	-	-
+WeaponFunctionResource	MaxClips	Ammo	INT	4c	-	-
+WeaponFunctionResource	MultiShotAngle	Ammo	FLOA	5c	-	-
+WeaponFunctionResource	MultiShotAsOne	Ammo	BOOL	60	-	-
+WeaponFunctionResource	MultiShotBullets	Ammo	INT	58	-	-
+WeaponFunctionResource	PassCounter	Ammo	INT	44	-	-
+WeaponFunctionResource	Range	Ammo	FLOA	30	-	-
+WeaponFunctionResource	RateOfFire	Ammo	FLOA	64	-	-
+WeaponFunctionResource	ShareWithPrimary	Ammo	BOOL	68	-	-
+WeaponFunctionResource	SingleShot	Ammo	BOOL	61	-	-
+WeaponFunctionResource	Speed	Ammo	FLOA	34	-	-
+WeaponFunctionResource	Type	Ammo	EAMT	3c	-	-
+WeaponFunctionResource	Unlimited	Ammo	BOOL	38	-	-
+WeaponFunctionResource	Radius	AutoAim	FLOA	188	-	-
+WeaponFunctionResource	Range	AutoAim	FLOA	184	-	-
+WeaponFunctionResource	Delay	Burst	FLOA	7c	-	-
+WeaponFunctionResource	Length	Burst	INT	78	-	-
+WeaponFunctionResource	CenterCrosshair	ChoYan	ref Material	e4	-	-
+WeaponFunctionResource	MaxClips	ChoYan	INT	cc	-	-
+WeaponFunctionResource	MaxSpreadFactor	ChoYan	FLOA	d0	-	-
+WeaponFunctionResource	MultiShotDeviation	ChoYan	FLOA	dc	-	-
+WeaponFunctionResource	SpeedModifier	ChoYan	FLOA	d8	-	-
+WeaponFunctionResource	SpreadCrosshair	ChoYan	ref Material	e0	-	-
+WeaponFunctionResource	SpreadSpeedFactor	ChoYan	FLOA	d4	-	-
+WeaponFunctionResource	CheckPenetration	FirstPerson	BOOL	22	-	-
+WeaponFunctionResource	Filter	FirstPerson	ref PostProcessPreset	16c	-	-
+WeaponFunctionResource	FireFromCamera	FirstPerson	BOOL	21	-	-
+WeaponFunctionResource	CenterCrosshair	Hakha	ref Material	11c	-	-
+WeaponFunctionResource	MaxClips	Hakha	INT	104	-	-
+WeaponFunctionResource	MaxSpreadFactor	Hakha	FLOA	108	-	-
+WeaponFunctionResource	MultiShotDeviation	Hakha	FLOA	114	-	-
+WeaponFunctionResource	SpeedModifier	Hakha	FLOA	110	-	-
+WeaponFunctionResource	SpreadCrosshair	Hakha	ref Material	118	-	-
+WeaponFunctionResource	SpreadSpeedFactor	Hakha	FLOA	10c	-	-
+WeaponFunctionResource	DamageMultiplier	Helghast	FLOA	128	-	-
+WeaponFunctionResource	MaxSpreadFactor	Helghast	FLOA	120	-	-
+WeaponFunctionResource	MultiShotDeviation	Helghast	FLOA	124	-	-
+WeaponFunctionResource	MovingAngleMS	ImprecisionAngles	FLOA	198	-	-
+WeaponFunctionResource	WhileCrouch	ImprecisionAngles	FLOA	190	-	-
+WeaponFunctionResource	WhileProne	ImprecisionAngles	FLOA	18c	-	-
+WeaponFunctionResource	WhileStanding	ImprecisionAngles	FLOA	194	-	-
+WeaponFunctionResource	CenterCrosshair	Luger	ref Material	c8	-	-
+WeaponFunctionResource	MaxClips	Luger	INT	b0	-	-
+WeaponFunctionResource	MaxSpreadFactor	Luger	FLOA	b4	-	-
+WeaponFunctionResource	MultiShotDeviation	Luger	FLOA	c0	-	-
+WeaponFunctionResource	SpeedModifier	Luger	FLOA	bc	-	-
+WeaponFunctionResource	SpreadCrosshair	Luger	ref Material	c4	-	-
+WeaponFunctionResource	SpreadSpeedFactor	Luger	FLOA	b8	-	-
+WeaponFunctionResource	MuzzleFlash	MuzzleFlash	ref MuzzleFlashResource	1b0	-	-
+WeaponFunctionResource	MuzzleFlash1stPerson	MuzzleFlash	ref MuzzleFlashResource	1b4	-	-
+WeaponFunctionResource	CenterCrosshair	OnlineHelghast	ref Material	168	-	-
+WeaponFunctionResource	DamageMultiplier	OnlineHelghast	FLOA	160	-	-
+WeaponFunctionResource	MaxClips	OnlineHelghast	INT	14c	-	-
+WeaponFunctionResource	MaxSpreadFactor	OnlineHelghast	FLOA	150	-	-
+WeaponFunctionResource	MultiShotDeviation	OnlineHelghast	FLOA	15c	-	-
+WeaponFunctionResource	SpeedModifier	OnlineHelghast	FLOA	158	-	-
+WeaponFunctionResource	SpreadCrosshair	OnlineHelghast	ref Material	164	-	-
+WeaponFunctionResource	SpreadSpeedFactor	OnlineHelghast	FLOA	154	-	-
+WeaponFunctionResource	CenterCrosshair	OnlineISA	ref Material	148	-	-
+WeaponFunctionResource	DamageMultiplier	OnlineISA	FLOA	140	-	-
+WeaponFunctionResource	MaxClips	OnlineISA	INT	12c	-	-
+WeaponFunctionResource	MaxSpreadFactor	OnlineISA	FLOA	130	-	-
+WeaponFunctionResource	MultiShotDeviation	OnlineISA	FLOA	13c	-	-
+WeaponFunctionResource	SpeedModifier	OnlineISA	FLOA	138	-	-
+WeaponFunctionResource	SpreadCrosshair	OnlineISA	ref Material	144	-	-
+WeaponFunctionResource	SpreadSpeedFactor	OnlineISA	FLOA	134	-	-
+WeaponFunctionResource	BarrelSmoke	Particles	ref ParticleSystemResource	1a0	-	-
+WeaponFunctionResource	CaseEject	Particles	ref ParticleSystemResource	1a4	-	-
+WeaponFunctionResource	CaseEjectSmoke	Particles	ref ParticleSystemResource	1a8	-	-
+WeaponFunctionResource	FlameThrower	Particles	ref ParticleSystemResource	1ac	-	-
+WeaponFunctionResource	Resource	Projectiles	ref ProjectileResource	19c	-	-
+WeaponFunctionResource	AddAmmo	Sounds	ref SoundResource	1dc	-	-
+WeaponFunctionResource	CaseEject	Sounds	ref SoundResource	1d4	-	-
+WeaponFunctionResource	CockGun	Sounds	ref SoundResource	1c8	-	-
+WeaponFunctionResource	Empty	Sounds	ref SoundResource	1cc	-	-
+WeaponFunctionResource	Firing	Sounds	ref SoundResource	1c4	-	-
+WeaponFunctionResource	Grab	Sounds	ref SoundResource	1bc	-	-
+WeaponFunctionResource	NoLineOfFire	Sounds	ref SoundResource	1e8	-	-
+WeaponFunctionResource	NoTarget	Sounds	ref SoundResource	1e4	-	-
+WeaponFunctionResource	Overheat	Sounds	ref SoundResource	1e0	-	-
+WeaponFunctionResource	Reload	Sounds	ref SoundResource	1d0	-	-
+WeaponFunctionResource	SniperZoom	Sounds	ref SoundResource	1d8	-	-
+WeaponFunctionResource	Stow	Sounds	ref SoundResource	1c0	-	-
+WeaponFunctionResource	AimRecoveryTime	Spread	FLOA	ac	-	-
+WeaponFunctionResource	IncreaseHorizontal	Spread	FLOA	a4	-	-
+WeaponFunctionResource	IncreaseVertical	Spread	FLOA	a8	-	-
+WeaponFunctionResource	MaxHorizontal	Spread	FLOA	9c	-	-
+WeaponFunctionResource	MaxVertical	Spread	FLOA	a0	-	-
+WeaponFunctionResource	Type	Spread	CHAR	98	-	-
+WeaponFunctionResource	SoundInnerRadius	Stimuli	FLOA	28	-	-
+WeaponFunctionResource	SoundOuterRadius	Stimuli	FLOA	2c	-	-
+WeaponFunctionResource	SoundSignature	Stimuli	FLOA	24	-	-
+WeaponFunctionResource	Decrease	Temperature	FLOA	84	-	-
+WeaponFunctionResource	Increase	Temperature	FLOA	80	-	-
+WeaponFunctionResource	CenterCrosshair	Templar	ref Material	100	-	-
+WeaponFunctionResource	MaxClips	Templar	INT	e8	-	-
+WeaponFunctionResource	MaxSpreadFactor	Templar	FLOA	ec	-	-
+WeaponFunctionResource	MultiShotDeviation	Templar	FLOA	f8	-	-
+WeaponFunctionResource	SpeedModifier	Templar	FLOA	f4	-	-
+WeaponFunctionResource	SpreadCrosshair	Templar	ref Material	fc	-	-
+WeaponFunctionResource	SpreadSpeedFactor	Templar	FLOA	f0	-	-
+WeaponFunctionResource	BonePrefix	Template	STR	1ec	-	-
+WeaponFunctionResource	IsPrimary	Template	BOOL	14	-	-
+WeaponFunctionResource	LargeIcon	Template	ref Texture	1c	-	-
+WeaponFunctionResource	SmallIcon	Template	ref Texture	18	-	-
+WeaponFunctionResource	Type	Template	EWPT	10	-	-
+WeaponFunctionResource	FireFromHelperNodes	ThirdPerson	BOOL	23	-	-
+WeaponFunctionResource	Color	Tracers	RGBA	8c	-	-
+WeaponFunctionResource	Frequency	Tracers	INT	88	-	-
+WeaponFunctionResource	Material	Tracers	ref Material	94	-	-
+WeaponFunctionResource	Scale	Tracers	FLOA	90	-	-
+WeaponFunctionResource	Duration	Zoom	FLOA	180	-	-
+WeaponFunctionResource	Max	Zoom	FLOA	17c	-	-
+WeaponFunctionResource	ReflexScope	Zoom	BOOL	20	-	-
+WeaponFunctionResource	Start	Zoom	FLOA	178	-	-
+WeaponFunctionResource	ZoomFilter	Zoom	ref PostProcessPreset	174	-	-
+WeaponFunctionResource	ZoomOverlay	Zoom	ref StaticMeshResource	170	-	-
+WeaponModelSetResource	AimHeadingRange	AimSettings	FRNG	40	-	-
+WeaponModelSetResource	AimPitchRange	AimSettings	FRNG	48	-	-
+WeaponModelSetResource	MaxAimHeadingSpeed	AimSettings	FLOA	34	-	-
+WeaponModelSetResource	MaxAimPitchSpeed	AimSettings	FLOA	38	-	-
+WeaponModelSetResource	MinAimSpeed	AimSettings	FLOA	3c	-	-
+WeaponModelSetResource	SetAimHeading	Animation	BOOL	2f	-	-
+WeaponModelSetResource	SetAimPitch	Animation	BOOL	30	-	-
+WeaponModelSetResource	UsePrimaryReloadAnim	Animation	BOOL	31	-	-
+WeaponModelSetResource	UseSecondaryReloadAnim	Animation	BOOL	32	-	-
+WeaponModelSetResource	AnimationManager	General	ref AnimationStateManager	18	-	-
+WeaponModelSetResource	CrawlAnimationManager	General	ref AnimationStateManager	28	-	-
+WeaponModelSetResource	FirstPerson	General	BOOL	2c	-	-
+WeaponModelSetResource	LadderAnimationManager	General	ref AnimationStateManager	1c	-	-
+WeaponModelSetResource	Model	General	ref SkinnedMeshResource	10	-	-
+WeaponModelSetResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+WeaponModelSetResource	PeekAnimationManager	General	ref AnimationStateManager	24	-	-
+WeaponModelSetResource	Ragdoll	General	ref RagdollResource	14	-	-
+WeaponModelSetResource	RopeAnimationManager	General	ref AnimationStateManager	20	-	-
+WeaponModelSetResource	Durations	Gestures	array FLOA	d0	-	-
+WeaponModelSetResource	EnableHeading	Model	BOOL	2e	-	-
+WeaponModelSetResource	LinkToAimPitch	Model	BOOL	2d	-	-
+WeaponModelSetResource	Backward	MovementSpeedMapping	array FVC2	8c	-	-
+WeaponModelSetResource	CrouchedAimed	MovementSpeedMapping	array FVC2	5c	-	-
+WeaponModelSetResource	CrouchedAlert	MovementSpeedMapping	array FVC2	50	-	-
+WeaponModelSetResource	Sidestep	MovementSpeedMapping	array FVC2	98	-	-
+WeaponModelSetResource	StandingAimed	MovementSpeedMapping	array FVC2	80	-	-
+WeaponModelSetResource	StandingAlert	MovementSpeedMapping	array FVC2	74	-	-
+WeaponModelSetResource	StandingIdle	MovementSpeedMapping	array FVC2	68	-	-
+WeaponModelSetResource	MaxSpeedBackward	Movement	FLOA	c4	-	-
+WeaponModelSetResource	MaxSpeedCrouched	Movement	FLOA	b4	-	-
+WeaponModelSetResource	MaxSpeedIdle	Movement	FLOA	cc	-	-
+WeaponModelSetResource	MaxSpeedSidestep	Movement	FLOA	bc	-	-
+WeaponModelSetResource	MaxSpeedSprinting	Movement	FLOA	a4	-	-
+WeaponModelSetResource	MaxSpeedStanding	Movement	FLOA	ac	-	-
+WeaponModelSetResource	MinSpeedBackward	Movement	FLOA	c0	-	-
+WeaponModelSetResource	MinSpeedCrouched	Movement	FLOA	b0	-	-
+WeaponModelSetResource	MinSpeedIdle	Movement	FLOA	c8	-	-
+WeaponModelSetResource	MinSpeedSidestep	Movement	FLOA	b8	-	-
+WeaponModelSetResource	MinSpeedStanding	Movement	FLOA	a8	-	-
+WeaponPickupInstance	Resource	General	ref WeaponPickupResource	110	-	-
+WeaponPickupResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+WeaponPickupResource	NumPrimAmmo	Settings	INT	20	-	-
+WeaponPickupResource	NumSecAmmo	Settings	INT	24	-	-
+WeaponResource	ActionRange	CloseCombat	FLOA	44	-	-
+WeaponResource	Damage	CloseCombat	FLOA	3c	-	-
+WeaponResource	DamageRange	CloseCombat	FLOA	40	-	-
+WeaponResource	Functions	General	array ref WeaponFunctionResource	10	-	-
+WeaponResource	FunctionsForLuger	General	array ref WeaponFunctionResource	1c	-	-
+WeaponResource	FunctionsForTemplar	General	array ref WeaponFunctionResource	28	-	-
+WeaponResource	NameIsIdentifier	General	BOOL	-	00177a88	00177a68
+WheeledVehicleResource	WheelMeshResource	General	ref StaticMeshResource	88	-	-
+WheeledVehicleResource	WheelAttachDeclares	General	array STR	8c	-	-
+WorldNode	Orientation	General	MPRJ	20	-	-
+WorldNode	Visible	General	BOOL	14	-	004f9a00
+Zone	Boundingbox	ZoneDescription	BBOX	60	-	-
+Zone	Filename	ZoneDescription	STR	78	-	-
+Zone	StaticMeshes	ZoneDescription	array ref CoreObject	30	-	-
+Zone	ZoneID	ZoneDescription	INT	24	-	-
+ZoneVisibilityInfo	Zones	General	array ref Zone	18	-	-

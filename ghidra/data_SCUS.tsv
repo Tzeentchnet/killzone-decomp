@@ -1,0 +1,80 @@
+# address	name	kind	what it is	evidence (hook: used while the game runs, code: read from the code, dump: seen in a memory dump)
+005134a8	gfx_commandBuffers	global	start of the two command buffers (DMA lists for VIF1), as uncached accelerated addresses (0x30000000 + address)	code
+005134b0	gfx_commandBufferEnds	global	end of the two command buffers	code
+00514018	loading_barTops	table	first line of the progress bar, by lines and widescreen (kind = 2 for [game+0x30] = 1, plus 1 for [game+0x34] = 1)	hook
+00519cd8	tex_pixelFormats	table	pixel formats, 0x34 bytes each: number, 3 unknown words, bits of the 4 channels, 4 channel masks, +0x24 bits per pixel, 3 names	code
+00559005	gfx_isDecalDepth	global	byte: 1 while the projection moves everything 1/16383 closer, for decals; see gfx_SetDecalDepthOffset	hook
+00559118	gfx_context	global	pointer to the render context, which is at 0x70003a00 in the scratchpad	hook
+00559170	resmgr	global	pointer to the resource manager; see structs_SCUS.tsv	hook
+00559178	game	global	pointer to the game object, vtable 0x005222b8; see structs_SCUS.tsv	hook
+00559298	loading_barHeights	table	height of the progress bar, same index as 0x00514018	hook
+00559540	cam_referenceFov	global	float, 75: field of view at which the LOD scale is 1; see render_SetLodScaleFromFov	hook
+00559cbd	particle_isDrawn	global	byte: with 0, no particles are drawn	code
+00559ff4	aiManager	global	pointer to the AI manager, vtable 0x00522778 (AIManagerKin)	dump
+0055a680	rand_seed	global	state of the random numbers	code
+0055a688	str_empty	global	the empty string	code
+0055a6ac	gfx_frameNumber	global	frames built since the start; a mesh keeps the frame in which it was last drawn	hook
+0055a6b0	gfx_buildBuffer	global	index of the command buffer that is being filled	hook
+0055a6b4	gfx_kickBuffer	global	index of the command buffer that is sent next	hook
+0055a6e0	gfx_vblankCount	global	vertical blanks since the start	hook
+0055a6e4	gfx_secondsPerVblank	global	float: 1/60 or 1/50, set by gfx_ApplyVideoMode	hook
+0055a6e8	gfx_bufferStates	global	one byte for each command buffer: not 0 = complete, waits to be sent	hook
+0055a710	post_glowPalette	global	pointer to the texture with the palette of the glow	hook
+0055a794	timer_isRunning	global	byte: the cycle counter is being summed up	code
+0055a795	gfx_isKicked	global	byte: a frame is on its way to the GPU	hook
+0055a7c8	loading_fade	global	fade of the loading screen, stepped in the vblank handler	hook
+0055a978	loading_barColour	global	colour of the progress bar	hook
+0055a9d4	loading_progress	global	progress of the load, from the level's stream: length of the bar in 1/256 pixels, up to 298 pixels	hook
+0055a9d8	loading_shownProgress	global	progress that the bar shows, in the same unit; moves 1/64 of the way to 0x0055a9d4 in each vblank	hook
+0055b3d8	mpeg_current	global	the movie that is being decoded	hook
+0055b710	fsrpc_client	global	client data of the file RPC to the IOP	code
+0055da60	gfx_movieTexture	global	texture object of the GS buffer that movies, blurred menus and dialogs use	hook
+0055dbd8	gfx_lodScaleCopy	global	copy of the LOD scale at +0x1ac of the context, for the VU1 programs that fade layers	code
+0055dd08	gfx_batchAttributes	global	attributes of the vertices that are being written; see gfx_BeginVertices	hook
+0055dd28	gfx_batchStart	global	start of the vertices that are being written; the first attribute is at +0x20	hook
+0055df38	gfx_defaultLayer	global	layer state for shapes without a material: texture +0x18, has a texture +0x28	hook
+0055dfb0	vu_programs	table	pieces of VU1 microcode, 0x18 bytes each, filled at start-up; see vuprograms_SCUS.tsv	code
+0055ea60	vec_zero	global	the vector (0, 0, 0)	code
+0055ea90	vec_up	global	the vector (0, 0, 1)	code
+0055eb00	mat_identity	global	the identity matrix	code
+0055ec20	mem_heap	global	the heap: state and free lists	code
+0055f0e8	timer_cycles	global	64 bits: sum of the CPU's cycle counter (COP0 Count)	hook
+0055f0f0	timer_lastCount	global	value of the cycle counter at the last sum	hook
+0055f0f8	world	global	pointer to the world: +0x20 number of managers, +0x28 their list	hook
+0055f0fc	game_seconds	global	float: the game's clock; animated textures, the sky and the wind in the grass follow it	hook
+0055f100	scene	global	pointer to the scene that visible objects are added to	code
+0055f104	scene_renderer	global	pointer to the scene renderer, vtable 0x00537b00	code
+0055f110	CoreObject_class	record	class record of CoreObject; those of all classes are in classes_SCUS.tsv	code
+00564b48	CheckPoint_nameObject	global	name of the current check point	hook
+005671a8	weapon_types	table	weapon types: {value, string}	code
+00567298	weapon_ammoTypes	table	ammunition types: {value, string}	code
+00572880	box_default	global	bounding box of objects without a mesh	code
+005728b0	box_endless	global	bounding box that contains everything	code
+005909d0	gfx_utilContext	global	pointer to the context that flat shapes and text use	code
+00590d90	lgkbm_state	global	state of the Logitech USB keyboard and mouse driver	hook
+70003a00	gfx_contextData	scratchpad	the render context; see structs_SCUS.tsv	hook
+70003d3c	gfx_commandCursor	scratchpad	next free place in the command buffer	hook
+70003d44	gfx_commandEnd	scratchpad	end of the command buffer	code
+70003d50	spr_stackTop	scratchpad	next free place of the stack in the scratchpad, starts at 0x70000000	code
+005207f8	CFileSystem_vtable	vtable	the file system, at [0x005590e0]; its pointer to the vtable is at +0x18	dump
+00520b08	ObjectManager_vtable	vtable	manager of the scenery	hook
+005222b8	ScriptInterface_vtable	vtable	the game object at [0x00559178], called CGame in the names of functions	hook
+00524b50	ThirdPersonHumanoidActor_vtable	vtable	the player's body	hook
+00525710	FirstPerson_vtable	vtable	view and weapon of the player, at [game+0x164]	hook
+00528068	EntityManager_vtable	vtable	manager of everything that acts, at [game+0x7c]	hook
+0052bd20	WeaponFunctionInstance_vtable	vtable	one way in which a weapon fires	hook
+0052ea78	CPssPlayer_vtable	vtable	movie player	hook
+0052eb28	CBufferedStream_vtable	vtable	file read with two buffers, for movies	hook
+00530c40	DynamicOmniLight_vtable	vtable	moving light: muzzle flash, explosion	hook
+00530cb0	LightingManager_vtable	vtable	light zones and moving lights	hook
+00531448	RenderZoneManager_vtable	vtable	far plane and fog, at [game+0x9c]	hook
+00531500	RenderZone_vtable	vtable	one zone	hook
+00537b00	SceneRenderer_vtable	vtable	sorts and draws the render entries	code
+00538210	MultiSkinnedMeshResource_vtable	vtable	several skinned meshes: count +0x3c, list +0x44	hook
+00538a70	SkinnedBlendShapeResource_vtable	vtable	face of a character that talks: mesh without an expression at +0x70	hook
+00539338	LinkedStaticMeshResource_vtable	vtable	static mesh on a bone: mesh +0x24, matrix +0x30, name of the bone +0x70	hook
+0053abb0	LodStaticMeshResource_vtable	vtable	levels of detail: count +0x20, list +0x28	hook
+0053ad88	MultiStaticMeshResource_vtable	vtable	several static meshes: count +0x38, list +0x40	hook
+0053aee0	RegularStaticMeshResource_vtable	vtable	one static mesh; see structs_SCUS.tsv	hook
+0053b8e8	LodSkinnedMeshResource_vtable	vtable	levels of detail: count +0x24, list +0x2c	hook
+0053bac8	RegularSkinnedMeshResource_vtable	vtable	one skinned mesh	hook

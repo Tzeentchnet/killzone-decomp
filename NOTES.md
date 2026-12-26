@@ -23,8 +23,43 @@
 - **SDK (304).** Signature matches from the PS2Recomp analyzer (libkernel, libmc, libmpeg, libipu, libpad, newlib, libgcc). Left out: functions under 32 bytes and signatures that matched twice. These are matches, not proof.
 - **Syscall stubs (34).** Named from the number in the stub (`addiu v1, N; syscall; jr ra`). `_LoadExecPS2` and `_iWakeupThread` keep the underscore because libkernel wraps them.
 - **Engine (12).** Renderer, movie, pad and timing functions whose behaviour was checked by hooking them in a running static recompilation of the game.
-- `funcinfo_SCUS.tsv` is not re-exported: it still has the old names until ApplyNames is run again.
+- `funcinfo_SCUS.tsv` kept the old names in this round; since 2026-12-26 it has the new ones.
+
+## Classes, renderer and missed functions (2026-12-26)
+The class system is now read from the program itself, and the renderer was studied to draw the same picture outside of the game.
+`ENGINE.md` says how both work. 3,116 names in `ghidra/hand_SCUS.txt` changed, and provisional ones went from 4,566 to 3,475. As
+before, the comment starts with the kind of evidence and ends with "(was X)", no line was added or removed, and all names are
+unique.
+
+| Comment starts with | New in `hand_SCUS.txt` | In `missed_SCUS.txt` | Meaning |
+|---|---:|---:|---|
+| checked by hooking it in the running game | 46 | 6 | Called or replaced in a static recompilation, and it does what the name says |
+| read from its code | 138 | 76 | Read in the decompiler, often with a memory dump next to it |
+| script method | 14 | 246 | The engine's own name; mostly from the round before |
+| setter / getter of the property | 87 | 207 | Named after the field in `fields_SCUS.tsv`; the field name is the engine's own |
+| factory of the class | 515 | 1 | From the class record |
+| vtable | 750 | 3,196 | Class from the record, slot from its number. With a use that is not known: `<Class>_v<slot>`, 98 and 858 of them |
+| property type | 1,467 | 591 | Functions of the 94 field types. `Prop<Type>_<Slot>` is our name; only the tags are the engine's |
+| provisional: called at | - | 214 | Not read yet, called `sub_<address>` |
+
+- **Tables.** `tools/classtable.py` writes classes, fields and virtual functions from the ELF and a memory dump. Code builds these
+  records at start-up, so the ELF alone is not enough. Three dumps of different levels give the same tables. `tools/vuprograms.py`
+  runs the code that fills the table of VU1 programs, and also disassembles them.
+- **Missed functions.** Ghidra did not make functions where nothing it had disassembled calls them. `ghidra/missed_SCUS.txt` has
+  4,538 of them: 4,260 that a vtable, class record or method pointer leads to, and 278 more that code calls. None of them is
+  inside a function that Ghidra did find. `ghidra/scripts/ApplyMissed.java` creates them with their names and comments; run it
+  after ApplyNames. Another 29 call targets are not in the list, because no function ends right before them. They need a look by
+  hand.
+- **R5900 instructions.** The decompiler stops at the first MMI or VU0 instruction, which is why so many functions had names like
+  `mmi_...`. `tools/r5900patch.py` writes a copy of the ELF for reading only, with plain MIPS instructions in their place.
+  `ghidra/scripts/DecompileAt.java` decompiles single functions of it in a few seconds, without an analysis.
+- **`funcinfo_SCUS.tsv`** has the current names (`tools/syncfuncinfo.py`). Sizes and callees are still those of the first export,
+  so missed functions are not in it.
+- **Corrections worth knowing.** Functions in slot +0x88 of `Entity` were called Render, Save or PlayEffect; they ask for meshes
+  and textures. Slot +0x6C adds render entries. `gfx_FatalHalt` sets the video mode, and `gfx_SetVideoMode` changes the size of
+  the command buffers.
 
 ## Next
+- The 214 `sub_` and 858 `_v` names in `missed_SCUS.txt`, and the 29 call targets that are not in it.
 - Round 2: every provisional name re-read with its callers (`tools/provctx.py` builds the contexts, prompt `ghidra/review/prompt_r1_kz.txt`, verdict lines `<PROG> 0x<addr> <old> CONFIRM|RENAME|UNSURE <new> <reason>`, applied with `tools/srprovapply.py`), then re-apply and re-export.
 - The four .REL overlays (BLGFX, NETWORK, ONLINE, DNASMC) and LOADER.ELF.
